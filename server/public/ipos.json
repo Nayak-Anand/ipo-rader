@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T17:05:41.646Z",
+  "updatedAt": "2026-11-29T07:51:00.737Z",
   "ipos": [
     {
       "id": "foodlink",
@@ -30,7 +30,7 @@
         "premium": 3.5,
         "kostak": null,
         "subjectToSauda": null,
-        "updatedAt": "28/11/2026, 10:35:41 pm",
+        "updatedAt": "29/11/2026, 1:21:00 pm",
         "history": [
           {
             "date": "24 Nov",
@@ -50,6 +50,10 @@
           },
           {
             "date": "28 Nov",
+            "premium": 3.5
+          },
+          {
+            "date": "29 Nov",
             "premium": 3.5
           }
         ]
@@ -87,7 +91,7 @@
         "premium": 3,
         "kostak": null,
         "subjectToSauda": null,
-        "updatedAt": "28/11/2026, 10:35:41 pm",
+        "updatedAt": "29/11/2026, 1:21:00 pm",
         "history": [
           {
             "date": "25 Nov",
@@ -103,6 +107,10 @@
           },
           {
             "date": "28 Nov",
+            "premium": 3
+          },
+          {
+            "date": "29 Nov",
             "premium": 3
           }
         ]
@@ -140,7 +148,7 @@
         "premium": 30,
         "kostak": null,
         "subjectToSauda": null,
-        "updatedAt": "28/11/2026, 10:35:41 pm",
+        "updatedAt": "29/11/2026, 1:21:00 pm",
         "history": [
           {
             "date": "26 Nov",
@@ -152,6 +160,10 @@
           },
           {
             "date": "28 Nov",
+            "premium": 30
+          },
+          {
+            "date": "29 Nov",
             "premium": 30
           }
         ]
@@ -187,7 +199,7 @@
         "premium": 24,
         "kostak": null,
         "subjectToSauda": null,
-        "updatedAt": "28/11/2026, 10:35:41 pm",
+        "updatedAt": "29/11/2026, 1:21:00 pm",
         "history": [
           {
             "date": "26 Nov",
@@ -199,6 +211,10 @@
           },
           {
             "date": "28 Nov",
+            "premium": 24
+          },
+          {
+            "date": "29 Nov",
             "premium": 24
           }
         ]
@@ -231,10 +247,10 @@
       "valuation": null,
       "listingPrice": null,
       "gmp": {
-        "premium": 19,
+        "premium": 18,
         "kostak": null,
         "subjectToSauda": null,
-        "updatedAt": "28/11/2026, 10:35:41 pm",
+        "updatedAt": "29/11/2026, 1:21:00 pm",
         "history": [
           {
             "date": "26 Nov",
@@ -247,6 +263,10 @@
           {
             "date": "28 Nov",
             "premium": 19
+          },
+          {
+            "date": "29 Nov",
+            "premium": 18
           }
         ]
       },
@@ -281,14 +301,46 @@
         "premium": 1.5,
         "kostak": null,
         "subjectToSauda": null,
-        "updatedAt": "28/11/2026, 10:35:41 pm",
+        "updatedAt": "29/11/2026, 1:21:00 pm",
         "history": [
           {
             "date": "28 Nov",
             "premium": 1.5
+          },
+          {
+            "date": "29 Nov",
+            "premium": 1.5
           }
         ]
       },
+      "subscription": null
+    },
+    {
+      "id": "integrismedtech",
+      "name": "Integris Medtech",
+      "symbol": "",
+      "board": "MAINBOARD",
+      "status": "UPCOMING",
+      "priceMin": null,
+      "priceMax": null,
+      "lotSize": null,
+      "issueSizeCr": null,
+      "freshIssueCr": null,
+      "ofsCr": null,
+      "openDate": "2026-12-04",
+      "closeDate": "2026-12-08",
+      "allotmentDate": "2026-12-09",
+      "refundDate": null,
+      "listingDate": "2026-12-11",
+      "registrar": null,
+      "exchange": null,
+      "about": null,
+      "strengths": [],
+      "risks": [],
+      "financials": [],
+      "valuation": null,
+      "listingPrice": null,
+      "gmp": null,
       "subscription": null
     },
     {
@@ -320,10 +372,14 @@
         "premium": 5,
         "kostak": null,
         "subjectToSauda": null,
-        "updatedAt": "28/11/2026, 10:35:41 pm",
+        "updatedAt": "29/11/2026, 1:21:00 pm",
         "history": [
           {
             "date": "28 Nov",
+            "premium": 5
+          },
+          {
+            "date": "29 Nov",
             "premium": 5
           }
         ]
@@ -359,10 +415,14 @@
         "premium": 1,
         "kostak": null,
         "subjectToSauda": null,
-        "updatedAt": "28/11/2026, 10:35:41 pm",
+        "updatedAt": "29/11/2026, 1:21:00 pm",
         "history": [
           {
             "date": "28 Nov",
+            "premium": 1
+          },
+          {
+            "date": "29 Nov",
             "premium": 1
           }
         ]
@@ -400,7 +460,7 @@
         "premium": 23,
         "kostak": null,
         "subjectToSauda": null,
-        "updatedAt": "28/11/2026, 10:35:41 pm",
+        "updatedAt": "29/11/2026, 1:21:00 pm",
         "history": [
           {
             "date": "24 Nov",
@@ -420,6 +480,10 @@
           },
           {
             "date": "28 Nov",
+            "premium": 23
+          },
+          {
+            "date": "29 Nov",
             "premium": 23
           }
         ]
@@ -457,7 +521,7 @@
         "premium": 0.7,
         "kostak": null,
         "subjectToSauda": null,
-        "updatedAt": "28/11/2026, 10:35:41 pm",
+        "updatedAt": "29/11/2026, 1:21:00 pm",
         "history": [
           {
             "date": "26 Nov",
@@ -469,6 +533,10 @@
           },
           {
             "date": "28 Nov",
+            "premium": 0.7
+          },
+          {
+            "date": "29 Nov",
             "premium": 0.7
           }
         ]
@@ -506,7 +574,7 @@
         "premium": 17,
         "kostak": null,
         "subjectToSauda": null,
-        "updatedAt": "28/11/2026, 10:35:41 pm",
+        "updatedAt": "29/11/2026, 1:21:00 pm",
         "history": [
           {
             "date": "21 Nov",
@@ -538,6 +606,10 @@
           },
           {
             "date": "28 Nov",
+            "premium": 17
+          },
+          {
+            "date": "29 Nov",
             "premium": 17
           }
         ]
@@ -605,7 +677,7 @@
         "premium": 1,
         "kostak": null,
         "subjectToSauda": null,
-        "updatedAt": "28/11/2026, 10:35:41 pm",
+        "updatedAt": "29/11/2026, 1:21:00 pm",
         "history": [
           {
             "date": "5 Nov",
@@ -702,6 +774,10 @@
           {
             "date": "28 Nov",
             "premium": 1
+          },
+          {
+            "date": "29 Nov",
+            "premium": 1
           }
         ]
       },
@@ -768,7 +844,7 @@
         "premium": 105,
         "kostak": null,
         "subjectToSauda": null,
-        "updatedAt": "28/11/2026, 10:35:41 pm",
+        "updatedAt": "29/11/2026, 1:21:00 pm",
         "history": [
           {
             "date": "4 Nov",
@@ -869,6 +945,10 @@
           {
             "date": "28 Nov",
             "premium": 105
+          },
+          {
+            "date": "29 Nov",
+            "premium": 105
           }
         ]
       },
@@ -905,7 +985,7 @@
         "premium": 27,
         "kostak": null,
         "subjectToSauda": null,
-        "updatedAt": "28/11/2026, 10:35:41 pm",
+        "updatedAt": "29/11/2026, 1:21:00 pm",
         "history": [
           {
             "date": "4 Nov",
@@ -1006,6 +1086,10 @@
           {
             "date": "28 Nov",
             "premium": 27
+          },
+          {
+            "date": "29 Nov",
+            "premium": 27
           }
         ]
       },
@@ -1042,7 +1126,7 @@
         "premium": 8,
         "kostak": null,
         "subjectToSauda": null,
-        "updatedAt": "28/11/2026, 10:35:41 pm",
+        "updatedAt": "29/11/2026, 1:21:00 pm",
         "history": [
           {
             "date": "28 Oct",
@@ -1171,6 +1255,10 @@
           {
             "date": "28 Nov",
             "premium": 8
+          },
+          {
+            "date": "29 Nov",
+            "premium": 8
           }
         ]
       },
@@ -1207,7 +1295,7 @@
         "premium": 8,
         "kostak": null,
         "subjectToSauda": null,
-        "updatedAt": "28/11/2026, 10:35:41 pm",
+        "updatedAt": "29/11/2026, 1:21:00 pm",
         "history": [
           {
             "date": "4 Nov",
@@ -1308,6 +1396,10 @@
           {
             "date": "28 Nov",
             "premium": 8
+          },
+          {
+            "date": "29 Nov",
+            "premium": 8
           }
         ]
       },
@@ -1344,7 +1436,7 @@
         "premium": 4,
         "kostak": null,
         "subjectToSauda": null,
-        "updatedAt": "28/11/2026, 10:35:41 pm",
+        "updatedAt": "29/11/2026, 1:21:00 pm",
         "history": [
           {
             "date": "30 Oct",
@@ -1465,6 +1557,10 @@
           {
             "date": "28 Nov",
             "premium": 4
+          },
+          {
+            "date": "29 Nov",
+            "premium": 4
           }
         ]
       },
@@ -1501,7 +1597,7 @@
         "premium": 1,
         "kostak": null,
         "subjectToSauda": null,
-        "updatedAt": "28/11/2026, 10:35:41 pm",
+        "updatedAt": "29/11/2026, 1:21:00 pm",
         "history": [
           {
             "date": "27 Oct",
@@ -1634,6 +1730,10 @@
           {
             "date": "28 Nov",
             "premium": 1
+          },
+          {
+            "date": "29 Nov",
+            "premium": 1
           }
         ]
       },
@@ -1670,7 +1770,7 @@
         "premium": 11,
         "kostak": null,
         "subjectToSauda": null,
-        "updatedAt": "28/11/2026, 10:35:41 pm",
+        "updatedAt": "29/11/2026, 1:21:00 pm",
         "history": [
           {
             "date": "1 Nov",
@@ -1783,6 +1883,10 @@
           {
             "date": "28 Nov",
             "premium": 11
+          },
+          {
+            "date": "29 Nov",
+            "premium": 11
           }
         ]
       },
@@ -1819,7 +1923,7 @@
         "premium": 69,
         "kostak": null,
         "subjectToSauda": null,
-        "updatedAt": "28/11/2026, 10:35:41 pm",
+        "updatedAt": "29/11/2026, 1:21:00 pm",
         "history": [
           {
             "date": "31 Oct",
@@ -1936,6 +2040,10 @@
           {
             "date": "28 Nov",
             "premium": 69
+          },
+          {
+            "date": "29 Nov",
+            "premium": 69
           }
         ]
       },
@@ -2002,7 +2110,7 @@
         "premium": 15.5,
         "kostak": null,
         "subjectToSauda": null,
-        "updatedAt": "28/11/2026, 10:35:41 pm",
+        "updatedAt": "29/11/2026, 1:21:00 pm",
         "history": [
           {
             "date": "31 Oct",
@@ -2118,6 +2226,10 @@
           },
           {
             "date": "28 Nov",
+            "premium": 15.5
+          },
+          {
+            "date": "29 Nov",
             "premium": 15.5
           }
         ]
@@ -2308,34 +2420,6 @@
       "subscription": {
         "total": 5.44
       }
-    },
-    {
-      "id": "integrismedtech",
-      "name": "Integris Medtech",
-      "symbol": "",
-      "board": "MAINBOARD",
-      "status": "LISTED",
-      "priceMin": null,
-      "priceMax": null,
-      "lotSize": null,
-      "issueSizeCr": null,
-      "freshIssueCr": null,
-      "ofsCr": null,
-      "openDate": "2026-11-27",
-      "closeDate": "2026-12-01",
-      "allotmentDate": "2026-12-02",
-      "refundDate": null,
-      "listingDate": "2026-12-04",
-      "registrar": null,
-      "exchange": null,
-      "about": null,
-      "strengths": [],
-      "risks": [],
-      "financials": [],
-      "valuation": null,
-      "listingPrice": null,
-      "gmp": null,
-      "subscription": null
     },
     {
       "id": "jioplatforms",
