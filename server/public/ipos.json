@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T23:34:20.839Z",
+  "updatedAt": "2026-12-01T16:28:50.162Z",
   "ipos": [
     {
       "id": "airpro",
@@ -63,7 +63,7 @@
         ]
       },
       "subscription": {
-        "total": 1.03
+        "total": 1.81
       }
     },
     {
@@ -95,7 +95,7 @@
         "premium": 34,
         "kostak": null,
         "subjectToSauda": null,
-        "updatedAt": "1/12/2026, 5:04:20 am",
+        "updatedAt": "1/12/2026, 9:58:50 pm",
         "history": [
           {
             "date": "26 Nov",
@@ -124,7 +124,7 @@
         ]
       },
       "subscription": {
-        "total": 0
+        "total": 4.95
       }
     },
     {
@@ -156,7 +156,7 @@
         "premium": 26,
         "kostak": null,
         "subjectToSauda": null,
-        "updatedAt": "1/12/2026, 5:04:20 am",
+        "updatedAt": "1/12/2026, 9:58:50 pm",
         "history": [
           {
             "date": "26 Nov",
@@ -184,7 +184,9 @@
           }
         ]
       },
-      "subscription": null
+      "subscription": {
+        "total": 4.65
+      }
     },
     {
       "id": "monomark",
@@ -195,7 +197,7 @@
       "priceMin": 60,
       "priceMax": 65,
       "lotSize": 225,
-      "issueSizeCr": 175.5,
+      "issueSizeCr": 122.91,
       "freshIssueCr": null,
       "ofsCr": null,
       "openDate": "2026-12-02",
@@ -212,10 +214,10 @@
       "valuation": null,
       "listingPrice": null,
       "gmp": {
-        "premium": 17.5,
+        "premium": 15,
         "kostak": null,
         "subjectToSauda": null,
-        "updatedAt": "1/12/2026, 5:04:20 am",
+        "updatedAt": "1/12/2026, 9:58:50 pm",
         "history": [
           {
             "date": "26 Nov",
@@ -239,7 +241,7 @@
           },
           {
             "date": "1 Dec",
-            "premium": 17.5
+            "premium": 15
           }
         ]
       },
@@ -254,7 +256,7 @@
       "priceMin": 105,
       "priceMax": 111,
       "lotSize": 135,
-      "issueSizeCr": 845.85,
+      "issueSizeCr": 592.54,
       "freshIssueCr": null,
       "ofsCr": null,
       "openDate": "2026-12-02",
@@ -271,10 +273,10 @@
       "valuation": null,
       "listingPrice": null,
       "gmp": {
-        "premium": 2,
+        "premium": 1,
         "kostak": null,
         "subjectToSauda": null,
-        "updatedAt": "1/12/2026, 5:04:20 am",
+        "updatedAt": "1/12/2026, 9:58:50 pm",
         "history": [
           {
             "date": "28 Nov",
@@ -290,10 +292,77 @@
           },
           {
             "date": "1 Dec",
-            "premium": 2
+            "premium": 1
           }
         ]
       },
+      "subscription": null
+    },
+    {
+      "id": "encube",
+      "name": "Encube Ethicals Limited",
+      "symbol": "ENCUBE",
+      "board": "MAINBOARD",
+      "status": "UPCOMING",
+      "priceMin": 625,
+      "priceMax": 657,
+      "lotSize": 22,
+      "issueSizeCr": 2975.77,
+      "freshIssueCr": null,
+      "ofsCr": null,
+      "openDate": "2026-12-03",
+      "closeDate": "2026-12-07",
+      "allotmentDate": "2026-12-08",
+      "refundDate": null,
+      "listingDate": "2026-12-10",
+      "registrar": null,
+      "exchange": "NSE",
+      "about": null,
+      "strengths": [],
+      "risks": [],
+      "financials": [],
+      "valuation": null,
+      "listingPrice": null,
+      "gmp": {
+        "premium": 180,
+        "kostak": null,
+        "subjectToSauda": null,
+        "updatedAt": "1/12/2026, 9:58:50 pm",
+        "history": [
+          {
+            "date": "1 Dec",
+            "premium": 180
+          }
+        ]
+      },
+      "subscription": null
+    },
+    {
+      "id": "travelplus",
+      "name": "Travelstack Tech Limited",
+      "symbol": "TRAVELPLUS",
+      "board": "MAINBOARD",
+      "status": "UPCOMING",
+      "priceMin": 166,
+      "priceMax": 175,
+      "lotSize": 85,
+      "issueSizeCr": 673.49,
+      "freshIssueCr": null,
+      "ofsCr": null,
+      "openDate": "2026-12-04",
+      "closeDate": "2026-12-08",
+      "allotmentDate": "2026-12-09",
+      "refundDate": null,
+      "listingDate": "2026-12-11",
+      "registrar": null,
+      "exchange": "NSE",
+      "about": null,
+      "strengths": [],
+      "risks": [],
+      "financials": [],
+      "valuation": null,
+      "listingPrice": null,
+      "gmp": null,
       "subscription": null
     },
     {
@@ -303,9 +372,9 @@
       "board": "SME",
       "status": "UPCOMING",
       "priceMin": null,
-      "priceMax": null,
-      "lotSize": null,
-      "issueSizeCr": null,
+      "priceMax": 70,
+      "lotSize": 2000,
+      "issueSizeCr": 40.4,
       "freshIssueCr": null,
       "ofsCr": null,
       "openDate": "2026-12-07",
@@ -350,10 +419,10 @@
       "valuation": null,
       "listingPrice": null,
       "gmp": {
-        "premium": 45,
+        "premium": 22,
         "kostak": null,
         "subjectToSauda": null,
-        "updatedAt": "1/12/2026, 5:04:20 am",
+        "updatedAt": "1/12/2026, 9:58:50 pm",
         "history": [
           {
             "date": "30 Nov",
@@ -361,10 +430,38 @@
           },
           {
             "date": "1 Dec",
-            "premium": 45
+            "premium": 22
           }
         ]
       },
+      "subscription": null
+    },
+    {
+      "id": "shreebalajeetapespackaging",
+      "name": "Shree Balajee Tapes & Packaging",
+      "symbol": "",
+      "board": "SME",
+      "status": "UPCOMING",
+      "priceMin": null,
+      "priceMax": 114,
+      "lotSize": 1200,
+      "issueSizeCr": 16.54,
+      "freshIssueCr": null,
+      "ofsCr": null,
+      "openDate": "2026-12-04",
+      "closeDate": "2026-12-08",
+      "allotmentDate": "2026-12-09",
+      "refundDate": null,
+      "listingDate": "2026-12-11",
+      "registrar": null,
+      "exchange": null,
+      "about": null,
+      "strengths": [],
+      "risks": [],
+      "financials": [],
+      "valuation": null,
+      "listingPrice": null,
+      "gmp": null,
       "subscription": null
     },
     {
@@ -374,8 +471,8 @@
       "board": "MAINBOARD",
       "status": "UPCOMING",
       "priceMin": null,
-      "priceMax": 0,
-      "lotSize": null,
+      "priceMax": 642,
+      "lotSize": 23,
       "issueSizeCr": 550,
       "freshIssueCr": null,
       "ofsCr": null,
@@ -393,14 +490,14 @@
       "valuation": null,
       "listingPrice": null,
       "gmp": {
-        "premium": 80,
+        "premium": 40,
         "kostak": null,
         "subjectToSauda": null,
-        "updatedAt": "1/12/2026, 5:04:20 am",
+        "updatedAt": "1/12/2026, 9:58:50 pm",
         "history": [
           {
             "date": "1 Dec",
-            "premium": 80
+            "premium": 40
           }
         ]
       },
@@ -435,7 +532,7 @@
         "premium": 3,
         "kostak": null,
         "subjectToSauda": null,
-        "updatedAt": "1/12/2026, 5:04:20 am",
+        "updatedAt": "1/12/2026, 9:58:50 pm",
         "history": [
           {
             "date": "28 Nov",
@@ -458,54 +555,11 @@
       "subscription": null
     },
     {
-      "id": "encubeethicals",
-      "name": "Encube Ethicals",
-      "symbol": "",
-      "board": "MAINBOARD",
-      "status": "UPCOMING",
-      "priceMin": null,
-      "priceMax": 657,
-      "lotSize": 22,
-      "issueSizeCr": 2830.79,
-      "freshIssueCr": null,
-      "ofsCr": null,
-      "openDate": "2026-12-03",
-      "closeDate": "2026-12-07",
-      "allotmentDate": "2026-12-08",
-      "refundDate": null,
-      "listingDate": "2026-12-10",
-      "registrar": null,
-      "exchange": null,
-      "about": null,
-      "strengths": [],
-      "risks": [],
-      "financials": [],
-      "valuation": null,
-      "listingPrice": null,
-      "gmp": {
-        "premium": 166,
-        "kostak": null,
-        "subjectToSauda": null,
-        "updatedAt": "1/12/2026, 5:04:20 am",
-        "history": [
-          {
-            "date": "30 Nov",
-            "premium": 161
-          },
-          {
-            "date": "1 Dec",
-            "premium": 166
-          }
-        ]
-      },
-      "subscription": null
-    },
-    {
       "id": "foodlinkfbholdings",
       "name": "Foodlink F&B Holdings",
       "symbol": "",
       "board": "MAINBOARD",
-      "status": "OPEN",
+      "status": "CLOSED",
       "priceMin": null,
       "priceMax": 191,
       "lotSize": 78,
@@ -526,14 +580,14 @@
       "valuation": null,
       "listingPrice": null,
       "gmp": {
-        "premium": 1,
+        "premium": 1.25,
         "kostak": null,
         "subjectToSauda": null,
-        "updatedAt": "1/12/2026, 5:04:20 am",
+        "updatedAt": "1/12/2026, 9:58:50 pm",
         "history": [
           {
             "date": "1 Dec",
-            "premium": 1
+            "premium": 1.25
           }
         ]
       },
@@ -570,7 +624,7 @@
         "premium": 1,
         "kostak": null,
         "subjectToSauda": null,
-        "updatedAt": "1/12/2026, 5:04:20 am",
+        "updatedAt": "1/12/2026, 9:58:50 pm",
         "history": [
           {
             "date": "28 Nov",
@@ -592,67 +646,6 @@
       },
       "subscription": {
         "total": 1.69
-      }
-    },
-    {
-      "id": "mahanadicoalfields",
-      "name": "Mahanadi Coalfields",
-      "symbol": "",
-      "board": "MAINBOARD",
-      "status": "LISTED",
-      "priceMin": null,
-      "priceMax": 136,
-      "lotSize": 110,
-      "issueSizeCr": 8981.12,
-      "freshIssueCr": null,
-      "ofsCr": null,
-      "openDate": "2026-11-19",
-      "closeDate": "2026-11-23",
-      "allotmentDate": "2026-11-25",
-      "refundDate": null,
-      "listingDate": "2026-11-27",
-      "registrar": null,
-      "exchange": null,
-      "about": null,
-      "strengths": [],
-      "risks": [],
-      "financials": [],
-      "valuation": null,
-      "listingPrice": null,
-      "gmp": {
-        "premium": 0.7,
-        "kostak": null,
-        "subjectToSauda": null,
-        "updatedAt": "1/12/2026, 5:04:20 am",
-        "history": [
-          {
-            "date": "26 Nov",
-            "premium": 1
-          },
-          {
-            "date": "27 Nov",
-            "premium": 0.7
-          },
-          {
-            "date": "28 Nov",
-            "premium": 0.7
-          },
-          {
-            "date": "29 Nov",
-            "premium": 0.7
-          },
-          {
-            "date": "30 Nov",
-            "premium": 0.7
-          },
-          {
-            "date": "1 Dec",
-            "premium": 0.7
-          }
-        ]
-      },
-      "subscription": {
-        "total": 1.52
       }
     },
     {
@@ -684,7 +677,7 @@
         "premium": 23,
         "kostak": null,
         "subjectToSauda": null,
-        "updatedAt": "1/12/2026, 5:04:20 am",
+        "updatedAt": "1/12/2026, 9:58:50 pm",
         "history": [
           {
             "date": "24 Nov",
@@ -725,6 +718,67 @@
       }
     },
     {
+      "id": "mahanadicoalfields",
+      "name": "Mahanadi Coalfields",
+      "symbol": "",
+      "board": "MAINBOARD",
+      "status": "LISTED",
+      "priceMin": null,
+      "priceMax": 136,
+      "lotSize": 110,
+      "issueSizeCr": 8981.12,
+      "freshIssueCr": null,
+      "ofsCr": null,
+      "openDate": "2026-11-19",
+      "closeDate": "2026-11-23",
+      "allotmentDate": "2026-11-25",
+      "refundDate": null,
+      "listingDate": "2026-11-27",
+      "registrar": null,
+      "exchange": null,
+      "about": null,
+      "strengths": [],
+      "risks": [],
+      "financials": [],
+      "valuation": null,
+      "listingPrice": null,
+      "gmp": {
+        "premium": 0.7,
+        "kostak": null,
+        "subjectToSauda": null,
+        "updatedAt": "1/12/2026, 9:58:50 pm",
+        "history": [
+          {
+            "date": "26 Nov",
+            "premium": 1
+          },
+          {
+            "date": "27 Nov",
+            "premium": 0.7
+          },
+          {
+            "date": "28 Nov",
+            "premium": 0.7
+          },
+          {
+            "date": "29 Nov",
+            "premium": 0.7
+          },
+          {
+            "date": "30 Nov",
+            "premium": 0.7
+          },
+          {
+            "date": "1 Dec",
+            "premium": 0.7
+          }
+        ]
+      },
+      "subscription": {
+        "total": 1.52
+      }
+    },
+    {
       "id": "crystalcropprotection",
       "name": "Crystal Crop Protection",
       "symbol": "",
@@ -753,7 +807,7 @@
         "premium": 17,
         "kostak": null,
         "subjectToSauda": null,
-        "updatedAt": "1/12/2026, 5:04:20 am",
+        "updatedAt": "1/12/2026, 9:58:50 pm",
         "history": [
           {
             "date": "21 Nov",
@@ -864,7 +918,7 @@
         "premium": 1,
         "kostak": null,
         "subjectToSauda": null,
-        "updatedAt": "1/12/2026, 5:04:20 am",
+        "updatedAt": "1/12/2026, 9:58:50 pm",
         "history": [
           {
             "date": "5 Nov",
@@ -981,6 +1035,36 @@
       }
     },
     {
+      "id": "vectrasenprocon",
+      "name": "Vectras Enprocon",
+      "symbol": "",
+      "board": "SME",
+      "status": "LISTED",
+      "priceMin": null,
+      "priceMax": 105,
+      "lotSize": 1200,
+      "issueSizeCr": 53.05,
+      "freshIssueCr": null,
+      "ofsCr": null,
+      "openDate": "2026-10-30",
+      "closeDate": "2026-11-03",
+      "allotmentDate": "2026-11-04",
+      "refundDate": null,
+      "listingDate": "2026-11-06",
+      "registrar": null,
+      "exchange": null,
+      "about": null,
+      "strengths": [],
+      "risks": [],
+      "financials": [],
+      "valuation": null,
+      "listingPrice": null,
+      "gmp": null,
+      "subscription": {
+        "total": 4.2
+      }
+    },
+    {
       "id": "maxwellengineeringsolutions",
       "name": "Maxwell Engineering Solutions",
       "symbol": "",
@@ -1009,7 +1093,7 @@
         "premium": 105,
         "kostak": null,
         "subjectToSauda": null,
-        "updatedAt": "1/12/2026, 5:04:20 am",
+        "updatedAt": "1/12/2026, 9:58:50 pm",
         "history": [
           {
             "date": "4 Nov",
@@ -1158,7 +1242,7 @@
         "premium": 27,
         "kostak": null,
         "subjectToSauda": null,
-        "updatedAt": "1/12/2026, 5:04:20 am",
+        "updatedAt": "1/12/2026, 9:58:50 pm",
         "history": [
           {
             "date": "4 Nov",
@@ -1279,36 +1363,6 @@
       }
     },
     {
-      "id": "vectrasenprocon",
-      "name": "Vectras Enprocon",
-      "symbol": "",
-      "board": "SME",
-      "status": "LISTED",
-      "priceMin": null,
-      "priceMax": 105,
-      "lotSize": 1200,
-      "issueSizeCr": 53.05,
-      "freshIssueCr": null,
-      "ofsCr": null,
-      "openDate": "2026-10-30",
-      "closeDate": "2026-11-03",
-      "allotmentDate": "2026-11-04",
-      "refundDate": null,
-      "listingDate": "2026-11-06",
-      "registrar": null,
-      "exchange": null,
-      "about": null,
-      "strengths": [],
-      "risks": [],
-      "financials": [],
-      "valuation": null,
-      "listingPrice": null,
-      "gmp": null,
-      "subscription": {
-        "total": 4.2
-      }
-    },
-    {
       "id": "johnsoncabelectricals",
       "name": "Johnsoncab Electricals",
       "symbol": "",
@@ -1337,7 +1391,7 @@
         "premium": 8,
         "kostak": null,
         "subjectToSauda": null,
-        "updatedAt": "1/12/2026, 5:04:20 am",
+        "updatedAt": "1/12/2026, 9:58:50 pm",
         "history": [
           {
             "date": "28 Oct",
@@ -1514,7 +1568,7 @@
         "premium": 8,
         "kostak": null,
         "subjectToSauda": null,
-        "updatedAt": "1/12/2026, 5:04:20 am",
+        "updatedAt": "1/12/2026, 9:58:50 pm",
         "history": [
           {
             "date": "4 Nov",
@@ -1663,7 +1717,7 @@
         "premium": 1,
         "kostak": null,
         "subjectToSauda": null,
-        "updatedAt": "1/12/2026, 5:04:20 am",
+        "updatedAt": "1/12/2026, 9:58:50 pm",
         "history": [
           {
             "date": "27 Oct",
