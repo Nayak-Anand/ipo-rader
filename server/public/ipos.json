@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T17:24:14.495Z",
+  "updatedAt": "2026-12-06T07:59:21.112Z",
   "ipos": [
     {
       "id": "encube",
@@ -27,10 +27,10 @@
       "valuation": null,
       "listingPrice": null,
       "gmp": {
-        "premium": 227,
+        "premium": 229,
         "kostak": null,
         "subjectToSauda": null,
-        "updatedAt": "5/12/2026, 10:54:14 pm",
+        "updatedAt": "6/12/2026, 1:29:21 pm",
         "history": [
           {
             "date": "4 Dec",
@@ -39,6 +39,10 @@
           {
             "date": "5 Dec",
             "premium": 227
+          },
+          {
+            "date": "6 Dec",
+            "premium": 229
           }
         ]
       },
@@ -75,7 +79,7 @@
         "premium": 14,
         "kostak": null,
         "subjectToSauda": null,
-        "updatedAt": "5/12/2026, 10:54:14 pm",
+        "updatedAt": "6/12/2026, 1:29:21 pm",
         "history": [
           {
             "date": "4 Dec",
@@ -83,6 +87,10 @@
           },
           {
             "date": "5 Dec",
+            "premium": 14
+          },
+          {
+            "date": "6 Dec",
             "premium": 14
           }
         ]
@@ -120,7 +128,7 @@
         "premium": 32,
         "kostak": null,
         "subjectToSauda": null,
-        "updatedAt": "5/12/2026, 10:54:14 pm",
+        "updatedAt": "6/12/2026, 1:29:21 pm",
         "history": [
           {
             "date": "4 Dec",
@@ -128,6 +136,10 @@
           },
           {
             "date": "5 Dec",
+            "premium": 32
+          },
+          {
+            "date": "6 Dec",
             "premium": 32
           }
         ]
@@ -165,7 +177,7 @@
         "premium": 2.5,
         "kostak": null,
         "subjectToSauda": null,
-        "updatedAt": "5/12/2026, 10:54:14 pm",
+        "updatedAt": "6/12/2026, 1:29:21 pm",
         "history": [
           {
             "date": "4 Dec",
@@ -173,6 +185,10 @@
           },
           {
             "date": "5 Dec",
+            "premium": 2.5
+          },
+          {
+            "date": "6 Dec",
             "premium": 2.5
           }
         ]
@@ -240,10 +256,14 @@
         "premium": 17,
         "kostak": null,
         "subjectToSauda": null,
-        "updatedAt": "5/12/2026, 10:54:14 pm",
+        "updatedAt": "6/12/2026, 1:29:21 pm",
         "history": [
           {
             "date": "5 Dec",
+            "premium": 17
+          },
+          {
+            "date": "6 Dec",
             "premium": 17
           }
         ]
@@ -279,10 +299,14 @@
         "premium": 2,
         "kostak": null,
         "subjectToSauda": null,
-        "updatedAt": "5/12/2026, 10:54:14 pm",
+        "updatedAt": "6/12/2026, 1:29:21 pm",
         "history": [
           {
             "date": "5 Dec",
+            "premium": 2
+          },
+          {
+            "date": "6 Dec",
             "premium": 2
           }
         ]
@@ -315,14 +339,18 @@
       "valuation": null,
       "listingPrice": null,
       "gmp": {
-        "premium": 4,
+        "premium": 8,
         "kostak": null,
         "subjectToSauda": null,
-        "updatedAt": "5/12/2026, 10:54:14 pm",
+        "updatedAt": "6/12/2026, 1:29:21 pm",
         "history": [
           {
             "date": "5 Dec",
             "premium": 4
+          },
+          {
+            "date": "6 Dec",
+            "premium": 8
           }
         ]
       },
@@ -385,10 +413,14 @@
         "premium": 4,
         "kostak": null,
         "subjectToSauda": null,
-        "updatedAt": "5/12/2026, 10:54:14 pm",
+        "updatedAt": "6/12/2026, 1:29:21 pm",
         "history": [
           {
             "date": "5 Dec",
+            "premium": 4
+          },
+          {
+            "date": "6 Dec",
             "premium": 4
           }
         ]
@@ -405,6 +437,34 @@
       "priceMax": null,
       "lotSize": null,
       "issueSizeCr": null,
+      "freshIssueCr": null,
+      "ofsCr": null,
+      "openDate": "2026-12-10",
+      "closeDate": "2026-12-14",
+      "allotmentDate": "2026-12-15",
+      "refundDate": null,
+      "listingDate": "2026-12-17",
+      "registrar": null,
+      "exchange": null,
+      "about": null,
+      "strengths": [],
+      "risks": [],
+      "financials": [],
+      "valuation": null,
+      "listingPrice": null,
+      "gmp": null,
+      "subscription": null
+    },
+    {
+      "id": "lalbabaengineering",
+      "name": "Lalbaba Engineering",
+      "symbol": "",
+      "board": "MAINBOARD",
+      "status": "UPCOMING",
+      "priceMin": null,
+      "priceMax": null,
+      "lotSize": null,
+      "issueSizeCr": 967,
       "freshIssueCr": null,
       "ofsCr": null,
       "openDate": "2026-12-10",
@@ -449,45 +509,6 @@
       "valuation": null,
       "listingPrice": null,
       "gmp": null,
-      "subscription": null
-    },
-    {
-      "id": "veritasfinance",
-      "name": "Veritas Finance",
-      "symbol": "",
-      "board": "MAINBOARD",
-      "status": "UPCOMING",
-      "priceMin": null,
-      "priceMax": 351,
-      "lotSize": 42,
-      "issueSizeCr": 1183.57,
-      "freshIssueCr": null,
-      "ofsCr": null,
-      "openDate": "2026-12-09",
-      "closeDate": "2026-12-11",
-      "allotmentDate": "2026-12-14",
-      "refundDate": null,
-      "listingDate": "2026-12-16",
-      "registrar": null,
-      "exchange": null,
-      "about": null,
-      "strengths": [],
-      "risks": [],
-      "financials": [],
-      "valuation": null,
-      "listingPrice": null,
-      "gmp": {
-        "premium": 7,
-        "kostak": null,
-        "subjectToSauda": null,
-        "updatedAt": "5/12/2026, 10:54:14 pm",
-        "history": [
-          {
-            "date": "5 Dec",
-            "premium": 7
-          }
-        ]
-      },
       "subscription": null
     },
     {
@@ -544,10 +565,10 @@
       "valuation": null,
       "listingPrice": null,
       "gmp": {
-        "premium": 3,
+        "premium": 2.5,
         "kostak": null,
         "subjectToSauda": null,
-        "updatedAt": "5/12/2026, 10:54:14 pm",
+        "updatedAt": "6/12/2026, 1:29:21 pm",
         "history": [
           {
             "date": "4 Dec",
@@ -556,6 +577,53 @@
           {
             "date": "5 Dec",
             "premium": 3
+          },
+          {
+            "date": "6 Dec",
+            "premium": 2.5
+          }
+        ]
+      },
+      "subscription": null
+    },
+    {
+      "id": "veritasfinance",
+      "name": "Veritas Finance",
+      "symbol": "",
+      "board": "MAINBOARD",
+      "status": "UPCOMING",
+      "priceMin": null,
+      "priceMax": 351,
+      "lotSize": 42,
+      "issueSizeCr": 1183.57,
+      "freshIssueCr": null,
+      "ofsCr": null,
+      "openDate": "2026-12-09",
+      "closeDate": "2026-12-11",
+      "allotmentDate": "2026-12-14",
+      "refundDate": null,
+      "listingDate": "2026-12-16",
+      "registrar": null,
+      "exchange": null,
+      "about": null,
+      "strengths": [],
+      "risks": [],
+      "financials": [],
+      "valuation": null,
+      "listingPrice": null,
+      "gmp": {
+        "premium": 5,
+        "kostak": null,
+        "subjectToSauda": null,
+        "updatedAt": "6/12/2026, 1:29:21 pm",
+        "history": [
+          {
+            "date": "5 Dec",
+            "premium": 7
+          },
+          {
+            "date": "6 Dec",
+            "premium": 5
           }
         ]
       },
@@ -590,7 +658,7 @@
         "premium": 29,
         "kostak": null,
         "subjectToSauda": null,
-        "updatedAt": "5/12/2026, 10:54:14 pm",
+        "updatedAt": "6/12/2026, 1:29:21 pm",
         "history": [
           {
             "date": "3 Dec",
@@ -602,6 +670,10 @@
           },
           {
             "date": "5 Dec",
+            "premium": 29
+          },
+          {
+            "date": "6 Dec",
             "premium": 29
           }
         ]
@@ -704,7 +776,7 @@
         "premium": 3,
         "kostak": null,
         "subjectToSauda": null,
-        "updatedAt": "5/12/2026, 10:54:14 pm",
+        "updatedAt": "6/12/2026, 1:29:21 pm",
         "history": [
           {
             "date": "28 Nov",
@@ -737,52 +809,15 @@
           {
             "date": "5 Dec",
             "premium": 3
+          },
+          {
+            "date": "6 Dec",
+            "premium": 3
           }
         ]
       },
       "subscription": {
         "total": 3.6
-      }
-    },
-    {
-      "id": "monomarkengineering",
-      "name": "Monomark Engineering",
-      "symbol": "",
-      "board": "MAINBOARD",
-      "status": "CLOSED",
-      "priceMin": null,
-      "priceMax": 65,
-      "lotSize": 225,
-      "issueSizeCr": 175.5,
-      "freshIssueCr": null,
-      "ofsCr": null,
-      "openDate": "2026-12-02",
-      "closeDate": "2026-12-04",
-      "allotmentDate": "2026-12-07",
-      "refundDate": null,
-      "listingDate": "2026-12-09",
-      "registrar": null,
-      "exchange": null,
-      "about": null,
-      "strengths": [],
-      "risks": [],
-      "financials": [],
-      "valuation": null,
-      "listingPrice": null,
-      "gmp": {
-        "premium": 18,
-        "kostak": null,
-        "subjectToSauda": null,
-        "updatedAt": "5/12/2026, 10:54:14 pm",
-        "history": [
-          {
-            "date": "5 Dec",
-            "premium": 18
-          }
-        ]
-      },
-      "subscription": {
-        "total": 139.82
       }
     },
     {
@@ -814,16 +849,65 @@
         "premium": 1,
         "kostak": null,
         "subjectToSauda": null,
-        "updatedAt": "5/12/2026, 10:54:14 pm",
+        "updatedAt": "6/12/2026, 1:29:21 pm",
         "history": [
           {
             "date": "5 Dec",
+            "premium": 1
+          },
+          {
+            "date": "6 Dec",
             "premium": 1
           }
         ]
       },
       "subscription": {
         "total": 0.7
+      }
+    },
+    {
+      "id": "monomarkengineering",
+      "name": "Monomark Engineering",
+      "symbol": "",
+      "board": "MAINBOARD",
+      "status": "CLOSED",
+      "priceMin": null,
+      "priceMax": 65,
+      "lotSize": 225,
+      "issueSizeCr": 175.5,
+      "freshIssueCr": null,
+      "ofsCr": null,
+      "openDate": "2026-12-02",
+      "closeDate": "2026-12-04",
+      "allotmentDate": "2026-12-07",
+      "refundDate": null,
+      "listingDate": "2026-12-09",
+      "registrar": null,
+      "exchange": null,
+      "about": null,
+      "strengths": [],
+      "risks": [],
+      "financials": [],
+      "valuation": null,
+      "listingPrice": null,
+      "gmp": {
+        "premium": 18,
+        "kostak": null,
+        "subjectToSauda": null,
+        "updatedAt": "6/12/2026, 1:29:21 pm",
+        "history": [
+          {
+            "date": "5 Dec",
+            "premium": 18
+          },
+          {
+            "date": "6 Dec",
+            "premium": 18
+          }
+        ]
+      },
+      "subscription": {
+        "total": 139.82
       }
     },
     {
@@ -855,7 +939,7 @@
         "premium": 8,
         "kostak": null,
         "subjectToSauda": null,
-        "updatedAt": "5/12/2026, 10:54:14 pm",
+        "updatedAt": "6/12/2026, 1:29:21 pm",
         "history": [
           {
             "date": "3 Dec",
@@ -867,6 +951,10 @@
           },
           {
             "date": "5 Dec",
+            "premium": 8
+          },
+          {
+            "date": "6 Dec",
             "premium": 8
           }
         ]
@@ -904,7 +992,7 @@
         "premium": 17,
         "kostak": null,
         "subjectToSauda": null,
-        "updatedAt": "5/12/2026, 10:54:14 pm",
+        "updatedAt": "6/12/2026, 1:29:21 pm",
         "history": [
           {
             "date": "3 Dec",
@@ -916,6 +1004,10 @@
           },
           {
             "date": "5 Dec",
+            "premium": 17
+          },
+          {
+            "date": "6 Dec",
             "premium": 17
           }
         ]
@@ -983,7 +1075,7 @@
         "premium": 1.5,
         "kostak": null,
         "subjectToSauda": null,
-        "updatedAt": "5/12/2026, 10:54:14 pm",
+        "updatedAt": "6/12/2026, 1:29:21 pm",
         "history": [
           {
             "date": "1 Dec",
@@ -1003,6 +1095,10 @@
           },
           {
             "date": "5 Dec",
+            "premium": 1.5
+          },
+          {
+            "date": "6 Dec",
             "premium": 1.5
           }
         ]
@@ -4379,328 +4475,6 @@
       },
       "subscription": {
         "total": 132.81
-      }
-    },
-    {
-      "id": "ravitaengineeringservices",
-      "name": "Ravita Engineering Services",
-      "symbol": "",
-      "board": "SME",
-      "status": "LISTED",
-      "priceMin": null,
-      "priceMax": 112,
-      "lotSize": 1200,
-      "issueSizeCr": 116.05,
-      "freshIssueCr": null,
-      "ofsCr": null,
-      "openDate": "2026-10-14",
-      "closeDate": "2026-10-16",
-      "allotmentDate": "2026-10-19",
-      "refundDate": null,
-      "listingDate": "2026-10-22",
-      "registrar": null,
-      "exchange": null,
-      "about": null,
-      "strengths": [],
-      "risks": [],
-      "financials": [],
-      "valuation": null,
-      "listingPrice": null,
-      "gmp": {
-        "premium": 1,
-        "kostak": null,
-        "subjectToSauda": null,
-        "updatedAt": "13/11/2026, 10:10:35 pm",
-        "history": [
-          {
-            "date": "18 Oct",
-            "premium": 4.5
-          },
-          {
-            "date": "19 Oct",
-            "premium": 7
-          },
-          {
-            "date": "20 Oct",
-            "premium": 2
-          },
-          {
-            "date": "21 Oct",
-            "premium": 1
-          },
-          {
-            "date": "22 Oct",
-            "premium": 1
-          },
-          {
-            "date": "23 Oct",
-            "premium": 1
-          },
-          {
-            "date": "24 Oct",
-            "premium": 1
-          },
-          {
-            "date": "25 Oct",
-            "premium": 1
-          },
-          {
-            "date": "26 Oct",
-            "premium": 1
-          },
-          {
-            "date": "27 Oct",
-            "premium": 1
-          },
-          {
-            "date": "28 Oct",
-            "premium": 1
-          },
-          {
-            "date": "29 Oct",
-            "premium": 1
-          },
-          {
-            "date": "30 Oct",
-            "premium": 1
-          },
-          {
-            "date": "31 Oct",
-            "premium": 1
-          },
-          {
-            "date": "1 Nov",
-            "premium": 1
-          },
-          {
-            "date": "2 Nov",
-            "premium": 1
-          },
-          {
-            "date": "3 Nov",
-            "premium": 1
-          },
-          {
-            "date": "4 Nov",
-            "premium": 1
-          },
-          {
-            "date": "5 Nov",
-            "premium": 1
-          },
-          {
-            "date": "6 Nov",
-            "premium": 1
-          },
-          {
-            "date": "7 Nov",
-            "premium": 1
-          },
-          {
-            "date": "8 Nov",
-            "premium": 1
-          },
-          {
-            "date": "9 Nov",
-            "premium": 1
-          },
-          {
-            "date": "10 Nov",
-            "premium": 1
-          },
-          {
-            "date": "11 Nov",
-            "premium": 1
-          },
-          {
-            "date": "12 Nov",
-            "premium": 1
-          },
-          {
-            "date": "13 Nov",
-            "premium": 1
-          }
-        ]
-      },
-      "subscription": {
-        "total": 7.11
-      }
-    },
-    {
-      "id": "fusioncx",
-      "name": "Fusion CX",
-      "symbol": "",
-      "board": "MAINBOARD",
-      "status": "LISTED",
-      "priceMin": null,
-      "priceMax": 289,
-      "lotSize": 51,
-      "issueSizeCr": 702,
-      "freshIssueCr": null,
-      "ofsCr": null,
-      "openDate": "2026-10-14",
-      "closeDate": "2026-10-16",
-      "allotmentDate": "2026-10-19",
-      "refundDate": null,
-      "listingDate": "2026-10-22",
-      "registrar": null,
-      "exchange": null,
-      "about": null,
-      "strengths": [],
-      "risks": [],
-      "financials": [],
-      "valuation": null,
-      "listingPrice": null,
-      "gmp": {
-        "premium": 13.5,
-        "kostak": null,
-        "subjectToSauda": null,
-        "updatedAt": "12/11/2026, 10:29:10 pm",
-        "history": [
-          {
-            "date": "9 Oct",
-            "premium": 55
-          },
-          {
-            "date": "10 Oct",
-            "premium": 55
-          },
-          {
-            "date": "11 Oct",
-            "premium": 20
-          },
-          {
-            "date": "12 Oct",
-            "premium": 19
-          },
-          {
-            "date": "13 Oct",
-            "premium": 33.5
-          },
-          {
-            "date": "14 Oct",
-            "premium": 33
-          },
-          {
-            "date": "15 Oct",
-            "premium": 20
-          },
-          {
-            "date": "16 Oct",
-            "premium": 10
-          },
-          {
-            "date": "17 Oct",
-            "premium": 14
-          },
-          {
-            "date": "18 Oct",
-            "premium": 19
-          },
-          {
-            "date": "19 Oct",
-            "premium": 20
-          },
-          {
-            "date": "20 Oct",
-            "premium": 20
-          },
-          {
-            "date": "21 Oct",
-            "premium": 13
-          },
-          {
-            "date": "22 Oct",
-            "premium": 13.5
-          },
-          {
-            "date": "23 Oct",
-            "premium": 13.5
-          },
-          {
-            "date": "24 Oct",
-            "premium": 13.5
-          },
-          {
-            "date": "25 Oct",
-            "premium": 13.5
-          },
-          {
-            "date": "26 Oct",
-            "premium": 13.5
-          },
-          {
-            "date": "27 Oct",
-            "premium": 13.5
-          },
-          {
-            "date": "28 Oct",
-            "premium": 13.5
-          },
-          {
-            "date": "29 Oct",
-            "premium": 13.5
-          },
-          {
-            "date": "30 Oct",
-            "premium": 13.5
-          },
-          {
-            "date": "31 Oct",
-            "premium": 13.5
-          },
-          {
-            "date": "1 Nov",
-            "premium": 13.5
-          },
-          {
-            "date": "2 Nov",
-            "premium": 13.5
-          },
-          {
-            "date": "3 Nov",
-            "premium": 13.5
-          },
-          {
-            "date": "4 Nov",
-            "premium": 13.5
-          },
-          {
-            "date": "5 Nov",
-            "premium": 13.5
-          },
-          {
-            "date": "6 Nov",
-            "premium": 13.5
-          },
-          {
-            "date": "7 Nov",
-            "premium": 13.5
-          },
-          {
-            "date": "8 Nov",
-            "premium": 13.5
-          },
-          {
-            "date": "9 Nov",
-            "premium": 13.5
-          },
-          {
-            "date": "10 Nov",
-            "premium": 13.5
-          },
-          {
-            "date": "11 Nov",
-            "premium": 13.5
-          },
-          {
-            "date": "12 Nov",
-            "premium": 13.5
-          }
-        ]
-      },
-      "subscription": {
-        "total": 4.68
       }
     }
   ]
