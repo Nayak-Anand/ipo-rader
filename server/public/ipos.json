@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T07:59:21.112Z",
+  "updatedAt": "2026-12-06T17:23:15.095Z",
   "ipos": [
     {
       "id": "encube",
@@ -27,10 +27,10 @@
       "valuation": null,
       "listingPrice": null,
       "gmp": {
-        "premium": 229,
+        "premium": 220,
         "kostak": null,
         "subjectToSauda": null,
-        "updatedAt": "6/12/2026, 1:29:21 pm",
+        "updatedAt": "6/12/2026, 10:53:15 pm",
         "history": [
           {
             "date": "4 Dec",
@@ -42,7 +42,7 @@
           },
           {
             "date": "6 Dec",
-            "premium": 229
+            "premium": 220
           }
         ]
       },
@@ -79,7 +79,7 @@
         "premium": 14,
         "kostak": null,
         "subjectToSauda": null,
-        "updatedAt": "6/12/2026, 1:29:21 pm",
+        "updatedAt": "6/12/2026, 10:53:15 pm",
         "history": [
           {
             "date": "4 Dec",
@@ -128,7 +128,7 @@
         "premium": 32,
         "kostak": null,
         "subjectToSauda": null,
-        "updatedAt": "6/12/2026, 1:29:21 pm",
+        "updatedAt": "6/12/2026, 10:53:15 pm",
         "history": [
           {
             "date": "4 Dec",
@@ -177,7 +177,7 @@
         "premium": 2.5,
         "kostak": null,
         "subjectToSauda": null,
-        "updatedAt": "6/12/2026, 1:29:21 pm",
+        "updatedAt": "6/12/2026, 10:53:15 pm",
         "history": [
           {
             "date": "4 Dec",
@@ -256,7 +256,7 @@
         "premium": 17,
         "kostak": null,
         "subjectToSauda": null,
-        "updatedAt": "6/12/2026, 1:29:21 pm",
+        "updatedAt": "6/12/2026, 10:53:15 pm",
         "history": [
           {
             "date": "5 Dec",
@@ -299,7 +299,7 @@
         "premium": 2,
         "kostak": null,
         "subjectToSauda": null,
-        "updatedAt": "6/12/2026, 1:29:21 pm",
+        "updatedAt": "6/12/2026, 10:53:15 pm",
         "history": [
           {
             "date": "5 Dec",
@@ -342,7 +342,7 @@
         "premium": 8,
         "kostak": null,
         "subjectToSauda": null,
-        "updatedAt": "6/12/2026, 1:29:21 pm",
+        "updatedAt": "6/12/2026, 10:53:15 pm",
         "history": [
           {
             "date": "5 Dec",
@@ -413,7 +413,7 @@
         "premium": 4,
         "kostak": null,
         "subjectToSauda": null,
-        "updatedAt": "6/12/2026, 1:29:21 pm",
+        "updatedAt": "6/12/2026, 10:53:15 pm",
         "history": [
           {
             "date": "5 Dec",
@@ -568,7 +568,7 @@
         "premium": 2.5,
         "kostak": null,
         "subjectToSauda": null,
-        "updatedAt": "6/12/2026, 1:29:21 pm",
+        "updatedAt": "6/12/2026, 10:53:15 pm",
         "history": [
           {
             "date": "4 Dec",
@@ -615,7 +615,7 @@
         "premium": 5,
         "kostak": null,
         "subjectToSauda": null,
-        "updatedAt": "6/12/2026, 1:29:21 pm",
+        "updatedAt": "6/12/2026, 10:53:15 pm",
         "history": [
           {
             "date": "5 Dec",
@@ -658,7 +658,7 @@
         "premium": 29,
         "kostak": null,
         "subjectToSauda": null,
-        "updatedAt": "6/12/2026, 1:29:21 pm",
+        "updatedAt": "6/12/2026, 10:53:15 pm",
         "history": [
           {
             "date": "3 Dec",
@@ -776,7 +776,7 @@
         "premium": 3,
         "kostak": null,
         "subjectToSauda": null,
-        "updatedAt": "6/12/2026, 1:29:21 pm",
+        "updatedAt": "6/12/2026, 10:53:15 pm",
         "history": [
           {
             "date": "28 Nov",
@@ -849,7 +849,7 @@
         "premium": 1,
         "kostak": null,
         "subjectToSauda": null,
-        "updatedAt": "6/12/2026, 1:29:21 pm",
+        "updatedAt": "6/12/2026, 10:53:15 pm",
         "history": [
           {
             "date": "5 Dec",
@@ -894,7 +894,7 @@
         "premium": 18,
         "kostak": null,
         "subjectToSauda": null,
-        "updatedAt": "6/12/2026, 1:29:21 pm",
+        "updatedAt": "6/12/2026, 10:53:15 pm",
         "history": [
           {
             "date": "5 Dec",
@@ -936,10 +936,10 @@
       "valuation": null,
       "listingPrice": null,
       "gmp": {
-        "premium": 8,
+        "premium": 10,
         "kostak": null,
         "subjectToSauda": null,
-        "updatedAt": "6/12/2026, 1:29:21 pm",
+        "updatedAt": "6/12/2026, 10:53:15 pm",
         "history": [
           {
             "date": "3 Dec",
@@ -955,7 +955,7 @@
           },
           {
             "date": "6 Dec",
-            "premium": 8
+            "premium": 10
           }
         ]
       },
@@ -989,10 +989,10 @@
       "valuation": null,
       "listingPrice": null,
       "gmp": {
-        "premium": 17,
+        "premium": 12,
         "kostak": null,
         "subjectToSauda": null,
-        "updatedAt": "6/12/2026, 1:29:21 pm",
+        "updatedAt": "6/12/2026, 10:53:15 pm",
         "history": [
           {
             "date": "3 Dec",
@@ -1008,7 +1008,7 @@
           },
           {
             "date": "6 Dec",
-            "premium": 17
+            "premium": 12
           }
         ]
       },
@@ -1075,7 +1075,7 @@
         "premium": 1.5,
         "kostak": null,
         "subjectToSauda": null,
-        "updatedAt": "6/12/2026, 1:29:21 pm",
+        "updatedAt": "6/12/2026, 10:53:15 pm",
         "history": [
           {
             "date": "1 Dec",
