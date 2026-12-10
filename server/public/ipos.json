@@ -1,426 +1,25 @@
 {
-  "updatedAt": "2026-12-10T03:28:38.708Z",
+  "updatedAt": "2026-12-10T20:00:33.888Z",
   "ipos": [
     {
-      "id": "mehtahitec",
-      "name": "Mehta Hitech Industries Limited",
-      "symbol": "MEHTAHITEC",
-      "board": "MAINBOARD",
-      "status": "OPEN",
-      "priceMin": 225,
-      "priceMax": 240,
-      "lotSize": null,
-      "issueSizeCr": 108.32,
-      "freshIssueCr": null,
-      "ofsCr": null,
-      "openDate": "2026-12-08",
-      "closeDate": "2026-12-10",
-      "allotmentDate": null,
-      "refundDate": null,
-      "listingDate": null,
-      "registrar": null,
-      "exchange": "NSE",
-      "about": null,
-      "strengths": [],
-      "risks": [],
-      "financials": [],
-      "valuation": null,
-      "listingPrice": null,
-      "gmp": null,
-      "subscription": {
-        "total": 3.91
-      }
-    },
-    {
-      "id": "milegears",
-      "name": "Milestone Gears Limited",
-      "symbol": "MILEGEARS",
-      "board": "MAINBOARD",
-      "status": "OPEN",
-      "priceMin": 211,
-      "priceMax": 222,
-      "lotSize": 67,
-      "issueSizeCr": 718.08,
-      "freshIssueCr": null,
-      "ofsCr": null,
-      "openDate": "2026-12-08",
-      "closeDate": "2026-12-10",
-      "allotmentDate": "2026-12-11",
-      "refundDate": null,
-      "listingDate": "2026-12-15",
-      "registrar": null,
-      "exchange": "NSE",
-      "about": null,
-      "strengths": [],
-      "risks": [],
-      "financials": [],
-      "valuation": null,
-      "listingPrice": null,
-      "gmp": {
-        "premium": 5,
-        "kostak": null,
-        "subjectToSauda": null,
-        "updatedAt": "10/12/2026, 8:58:38 am",
-        "history": [
-          {
-            "date": "5 Dec",
-            "premium": 4
-          },
-          {
-            "date": "6 Dec",
-            "premium": 4
-          },
-          {
-            "date": "7 Dec",
-            "premium": 4
-          },
-          {
-            "date": "8 Dec",
-            "premium": 5
-          },
-          {
-            "date": "9 Dec",
-            "premium": 5
-          },
-          {
-            "date": "10 Dec",
-            "premium": 5
-          }
-        ]
-      },
-      "subscription": {
-        "total": 0.03
-      }
-    },
-    {
-      "id": "incrdfin",
-      "name": "InCred Holdings Limited",
-      "symbol": "INCRDFIN",
-      "board": "MAINBOARD",
-      "status": "OPEN",
-      "priceMin": 123,
-      "priceMax": 130,
-      "lotSize": 115,
-      "issueSizeCr": 1067.32,
-      "freshIssueCr": null,
-      "ofsCr": null,
-      "openDate": "2026-12-09",
-      "closeDate": "2026-12-11",
-      "allotmentDate": "2026-12-14",
-      "refundDate": null,
-      "listingDate": "2026-12-16",
-      "registrar": null,
-      "exchange": "NSE",
-      "about": null,
-      "strengths": [],
-      "risks": [],
-      "financials": [],
-      "valuation": null,
-      "listingPrice": null,
-      "gmp": {
-        "premium": 2,
-        "kostak": null,
-        "subjectToSauda": null,
-        "updatedAt": "10/12/2026, 8:58:38 am",
-        "history": [
-          {
-            "date": "8 Dec",
-            "premium": 2
-          },
-          {
-            "date": "9 Dec",
-            "premium": 2
-          },
-          {
-            "date": "10 Dec",
-            "premium": 2
-          }
-        ]
-      },
-      "subscription": {
-        "total": 0.49
-      }
-    },
-    {
-      "id": "veritasfin",
-      "name": "Veritas Finance Limited",
-      "symbol": "VERITASFIN",
-      "board": "MAINBOARD",
-      "status": "OPEN",
-      "priceMin": 333,
-      "priceMax": 351,
-      "lotSize": 42,
-      "issueSizeCr": 857.96,
-      "freshIssueCr": null,
-      "ofsCr": null,
-      "openDate": "2026-12-09",
-      "closeDate": "2026-12-11",
-      "allotmentDate": "2026-12-14",
-      "refundDate": null,
-      "listingDate": "2026-12-16",
-      "registrar": null,
-      "exchange": "NSE",
-      "about": null,
-      "strengths": [],
-      "risks": [],
-      "financials": [],
-      "valuation": null,
-      "listingPrice": null,
-      "gmp": {
-        "premium": 3,
-        "kostak": null,
-        "subjectToSauda": null,
-        "updatedAt": "10/12/2026, 8:58:38 am",
-        "history": [
-          {
-            "date": "8 Dec",
-            "premium": 5
-          },
-          {
-            "date": "9 Dec",
-            "premium": 3
-          },
-          {
-            "date": "10 Dec",
-            "premium": 3
-          }
-        ]
-      },
-      "subscription": {
-        "total": 0.01
-      }
-    },
-    {
-      "id": "acol",
-      "name": "Aditya Creative Ornaments Limited",
-      "symbol": "ACOL",
+      "id": "alpsdigitaldevices",
+      "name": "Alps Digital Devices",
+      "symbol": "",
       "board": "SME",
-      "status": "OPEN",
-      "priceMin": 101,
-      "priceMax": 106,
+      "status": "UPCOMING",
+      "priceMin": null,
+      "priceMax": 118,
       "lotSize": 1200,
-      "issueSizeCr": 48.81,
+      "issueSizeCr": 56.75,
       "freshIssueCr": null,
       "ofsCr": null,
-      "openDate": "2026-12-09",
-      "closeDate": "2026-12-11",
-      "allotmentDate": "2026-12-14",
+      "openDate": "2026-12-15",
+      "closeDate": "2026-12-17",
+      "allotmentDate": "2026-12-18",
       "refundDate": null,
-      "listingDate": "2026-12-16",
+      "listingDate": "2026-12-22",
       "registrar": null,
-      "exchange": "NSE",
-      "about": null,
-      "strengths": [],
-      "risks": [],
-      "financials": [],
-      "valuation": null,
-      "listingPrice": null,
-      "gmp": {
-        "premium": 2,
-        "kostak": null,
-        "subjectToSauda": null,
-        "updatedAt": "10/12/2026, 8:58:38 am",
-        "history": [
-          {
-            "date": "9 Dec",
-            "premium": 2
-          },
-          {
-            "date": "10 Dec",
-            "premium": 2
-          }
-        ]
-      },
-      "subscription": {
-        "total": 0.46
-      }
-    },
-    {
-      "id": "fibe",
-      "name": "Social Worth Technologies Limited",
-      "symbol": "FIBE",
-      "board": "MAINBOARD",
-      "status": "OPEN",
-      "priceMin": 170,
-      "priceMax": 179,
-      "lotSize": 83,
-      "issueSizeCr": 1011.79,
-      "freshIssueCr": null,
-      "ofsCr": null,
-      "openDate": "2026-12-10",
-      "closeDate": "2026-12-14",
-      "allotmentDate": "2026-12-15",
-      "refundDate": null,
-      "listingDate": "2026-12-17",
-      "registrar": null,
-      "exchange": "NSE",
-      "about": null,
-      "strengths": [],
-      "risks": [],
-      "financials": [],
-      "valuation": null,
-      "listingPrice": null,
-      "gmp": {
-        "premium": 7,
-        "kostak": null,
-        "subjectToSauda": null,
-        "updatedAt": "10/12/2026, 8:58:38 am",
-        "history": [
-          {
-            "date": "8 Dec",
-            "premium": 8
-          },
-          {
-            "date": "9 Dec",
-            "premium": 7
-          },
-          {
-            "date": "10 Dec",
-            "premium": 7
-          }
-        ]
-      },
-      "subscription": {
-        "total": 0
-      }
-    },
-    {
-      "id": "lalbaba",
-      "name": "Lalbaba Engineering Limited",
-      "symbol": "LALBABA",
-      "board": "MAINBOARD",
-      "status": "OPEN",
-      "priceMin": 400,
-      "priceMax": 422,
-      "lotSize": 35,
-      "issueSizeCr": 714.13,
-      "freshIssueCr": null,
-      "ofsCr": null,
-      "openDate": "2026-12-10",
-      "closeDate": "2026-12-14",
-      "allotmentDate": "2026-12-15",
-      "refundDate": null,
-      "listingDate": "2026-12-17",
-      "registrar": null,
-      "exchange": "NSE",
-      "about": null,
-      "strengths": [],
-      "risks": [],
-      "financials": [],
-      "valuation": null,
-      "listingPrice": null,
-      "gmp": {
-        "premium": 65,
-        "kostak": null,
-        "subjectToSauda": null,
-        "updatedAt": "10/12/2026, 8:58:38 am",
-        "history": [
-          {
-            "date": "9 Dec",
-            "premium": 55
-          },
-          {
-            "date": "10 Dec",
-            "premium": 65
-          }
-        ]
-      },
-      "subscription": {
-        "total": 0
-      }
-    },
-    {
-      "id": "aelncd4",
-      "name": "Adani Enterprises Limited",
-      "symbol": "AELNCD4",
-      "board": "MAINBOARD",
-      "status": "OPEN",
-      "priceMin": 1000,
-      "priceMax": 1000,
-      "lotSize": null,
-      "issueSizeCr": 500,
-      "freshIssueCr": null,
-      "ofsCr": null,
-      "openDate": "2026-12-09",
-      "closeDate": "2026-12-22",
-      "allotmentDate": null,
-      "refundDate": null,
-      "listingDate": null,
-      "registrar": null,
-      "exchange": "NSE",
-      "about": null,
-      "strengths": [],
-      "risks": [],
-      "financials": [],
-      "valuation": null,
-      "listingPrice": null,
-      "gmp": null,
-      "subscription": {
-        "total": 0.03
-      }
-    },
-    {
-      "id": "atomberg",
-      "name": "Atomberg Technologies Limited",
-      "symbol": "ATOMBERG",
-      "board": "MAINBOARD",
-      "status": "UPCOMING",
-      "priceMin": 120,
-      "priceMax": 127,
-      "lotSize": 118,
-      "issueSizeCr": 1354.47,
-      "freshIssueCr": null,
-      "ofsCr": null,
-      "openDate": "2026-12-11",
-      "closeDate": "2026-12-15",
-      "allotmentDate": "2026-12-16",
-      "refundDate": null,
-      "listingDate": "2026-12-18",
-      "registrar": null,
-      "exchange": "NSE",
-      "about": null,
-      "strengths": [],
-      "risks": [],
-      "financials": [],
-      "valuation": null,
-      "listingPrice": null,
-      "gmp": {
-        "premium": 29,
-        "kostak": null,
-        "subjectToSauda": null,
-        "updatedAt": "10/12/2026, 8:58:38 am",
-        "history": [
-          {
-            "date": "9 Dec",
-            "premium": 26
-          },
-          {
-            "date": "10 Dec",
-            "premium": 29
-          }
-        ]
-      },
-      "subscription": null
-    },
-    {
-      "id": "prismoyo",
-      "name": "Oravel Stays Limited",
-      "symbol": "PRISMOYO",
-      "board": "MAINBOARD",
-      "status": "UPCOMING",
-      "priceMin": 12,
-      "priceMax": 13,
-      "lotSize": null,
-      "issueSizeCr": 3629.27,
-      "freshIssueCr": null,
-      "ofsCr": null,
-      "openDate": "2026-12-11",
-      "closeDate": "2026-12-15",
-      "allotmentDate": null,
-      "refundDate": null,
-      "listingDate": null,
-      "registrar": null,
-      "exchange": "NSE",
+      "exchange": null,
       "about": null,
       "strengths": [],
       "risks": [],
@@ -442,11 +41,11 @@
       "issueSizeCr": 16.18,
       "freshIssueCr": null,
       "ofsCr": null,
-      "openDate": null,
-      "closeDate": null,
-      "allotmentDate": null,
+      "openDate": "2026-12-15",
+      "closeDate": "2026-12-17",
+      "allotmentDate": "2026-12-18",
       "refundDate": null,
-      "listingDate": null,
+      "listingDate": "2026-12-22",
       "registrar": null,
       "exchange": null,
       "about": null,
@@ -459,22 +58,22 @@
       "subscription": null
     },
     {
-      "id": "govindahnutrition",
-      "name": "Govindah Nutrition",
+      "id": "dasrahealthcare",
+      "name": "Dasra Healthcare",
       "symbol": "",
       "board": "SME",
       "status": "UPCOMING",
       "priceMin": null,
-      "priceMax": 178,
-      "lotSize": 800,
-      "issueSizeCr": 72.08,
+      "priceMax": 194,
+      "lotSize": 600,
+      "issueSizeCr": 72.75,
       "freshIssueCr": null,
       "ofsCr": null,
-      "openDate": "2026-12-11",
-      "closeDate": "2026-12-15",
-      "allotmentDate": "2026-12-16",
+      "openDate": "2026-12-15",
+      "closeDate": "2026-12-17",
+      "allotmentDate": "2026-12-18",
       "refundDate": null,
-      "listingDate": "2026-12-18",
+      "listingDate": "2026-12-22",
       "registrar": null,
       "exchange": null,
       "about": null,
@@ -515,7 +114,7 @@
         "premium": 0.6,
         "kostak": null,
         "subjectToSauda": null,
-        "updatedAt": "10/12/2026, 8:58:38 am",
+        "updatedAt": "11/12/2026, 1:30:33 am",
         "history": [
           {
             "date": "7 Dec",
@@ -532,10 +131,174 @@
           {
             "date": "10 Dec",
             "premium": 0.6
+          },
+          {
+            "date": "11 Dec",
+            "premium": 0.6
           }
         ]
       },
       "subscription": null
+    },
+    {
+      "id": "govindahnutrition",
+      "name": "Govindah Nutrition",
+      "symbol": "",
+      "board": "SME",
+      "status": "UPCOMING",
+      "priceMin": null,
+      "priceMax": 178,
+      "lotSize": 800,
+      "issueSizeCr": 72.08,
+      "freshIssueCr": null,
+      "ofsCr": null,
+      "openDate": "2026-12-11",
+      "closeDate": "2026-12-15",
+      "allotmentDate": "2026-12-16",
+      "refundDate": null,
+      "listingDate": "2026-12-18",
+      "registrar": null,
+      "exchange": null,
+      "about": null,
+      "strengths": [],
+      "risks": [],
+      "financials": [],
+      "valuation": null,
+      "listingPrice": null,
+      "gmp": {
+        "premium": 10,
+        "kostak": null,
+        "subjectToSauda": null,
+        "updatedAt": "11/12/2026, 1:30:33 am",
+        "history": [
+          {
+            "date": "11 Dec",
+            "premium": 10
+          }
+        ]
+      },
+      "subscription": null
+    },
+    {
+      "id": "atombergtechnologies",
+      "name": "Atomberg Technologies",
+      "symbol": "",
+      "board": "MAINBOARD",
+      "status": "UPCOMING",
+      "priceMin": null,
+      "priceMax": 127,
+      "lotSize": 118,
+      "issueSizeCr": 1329.57,
+      "freshIssueCr": null,
+      "ofsCr": null,
+      "openDate": "2026-12-11",
+      "closeDate": "2026-12-15",
+      "allotmentDate": "2026-12-16",
+      "refundDate": null,
+      "listingDate": "2026-12-18",
+      "registrar": null,
+      "exchange": null,
+      "about": null,
+      "strengths": [],
+      "risks": [],
+      "financials": [],
+      "valuation": null,
+      "listingPrice": null,
+      "gmp": {
+        "premium": 40,
+        "kostak": null,
+        "subjectToSauda": null,
+        "updatedAt": "11/12/2026, 1:30:33 am",
+        "history": [
+          {
+            "date": "11 Dec",
+            "premium": 40
+          }
+        ]
+      },
+      "subscription": null
+    },
+    {
+      "id": "socialworthtechnologies",
+      "name": "Social Worth Technologies",
+      "symbol": "",
+      "board": "MAINBOARD",
+      "status": "OPEN",
+      "priceMin": null,
+      "priceMax": 179,
+      "lotSize": 83,
+      "issueSizeCr": 1418.39,
+      "freshIssueCr": null,
+      "ofsCr": null,
+      "openDate": "2026-12-10",
+      "closeDate": "2026-12-14",
+      "allotmentDate": "2026-12-15",
+      "refundDate": null,
+      "listingDate": "2026-12-17",
+      "registrar": null,
+      "exchange": null,
+      "about": null,
+      "strengths": [],
+      "risks": [],
+      "financials": [],
+      "valuation": null,
+      "listingPrice": null,
+      "gmp": {
+        "premium": 2,
+        "kostak": null,
+        "subjectToSauda": null,
+        "updatedAt": "11/12/2026, 1:30:33 am",
+        "history": [
+          {
+            "date": "11 Dec",
+            "premium": 2
+          }
+        ]
+      },
+      "subscription": {
+        "total": 0.32
+      }
+    },
+    {
+      "id": "lalbabaengineering",
+      "name": "Lalbaba Engineering",
+      "symbol": "",
+      "board": "MAINBOARD",
+      "status": "OPEN",
+      "priceMin": null,
+      "priceMax": 422,
+      "lotSize": 35,
+      "issueSizeCr": 967,
+      "freshIssueCr": null,
+      "ofsCr": null,
+      "openDate": "2026-12-10",
+      "closeDate": "2026-12-14",
+      "allotmentDate": "2026-12-15",
+      "refundDate": null,
+      "listingDate": "2026-12-17",
+      "registrar": null,
+      "exchange": null,
+      "about": null,
+      "strengths": [],
+      "risks": [],
+      "financials": [],
+      "valuation": null,
+      "listingPrice": null,
+      "gmp": {
+        "premium": 83,
+        "kostak": null,
+        "subjectToSauda": null,
+        "updatedAt": "11/12/2026, 1:30:33 am",
+        "history": [
+          {
+            "date": "11 Dec",
+            "premium": 83
+          }
+        ]
+      },
+      "subscription": {
+        "total": 0.41
+      }
     },
     {
       "id": "sobofilmsholdings",
@@ -563,10 +326,10 @@
       "valuation": null,
       "listingPrice": null,
       "gmp": {
-        "premium": 7,
+        "premium": 11,
         "kostak": null,
         "subjectToSauda": null,
-        "updatedAt": "10/12/2026, 8:58:38 am",
+        "updatedAt": "11/12/2026, 1:30:33 am",
         "history": [
           {
             "date": "9 Dec",
@@ -575,11 +338,209 @@
           {
             "date": "10 Dec",
             "premium": 7
+          },
+          {
+            "date": "11 Dec",
+            "premium": 11
           }
         ]
       },
       "subscription": {
-        "total": 0
+        "total": 0.24
+      }
+    },
+    {
+      "id": "veritasfinance",
+      "name": "Veritas Finance",
+      "symbol": "",
+      "board": "MAINBOARD",
+      "status": "OPEN",
+      "priceMin": null,
+      "priceMax": 351,
+      "lotSize": 42,
+      "issueSizeCr": 1183.57,
+      "freshIssueCr": null,
+      "ofsCr": null,
+      "openDate": "2026-12-09",
+      "closeDate": "2026-12-11",
+      "allotmentDate": "2026-12-14",
+      "refundDate": null,
+      "listingDate": "2026-12-16",
+      "registrar": null,
+      "exchange": null,
+      "about": null,
+      "strengths": [],
+      "risks": [],
+      "financials": [],
+      "valuation": null,
+      "listingPrice": null,
+      "gmp": {
+        "premium": 3,
+        "kostak": null,
+        "subjectToSauda": null,
+        "updatedAt": "11/12/2026, 1:30:33 am",
+        "history": [
+          {
+            "date": "11 Dec",
+            "premium": 3
+          }
+        ]
+      },
+      "subscription": {
+        "total": 0.32
+      }
+    },
+    {
+      "id": "adityacreativeornaments",
+      "name": "Aditya Creative Ornaments",
+      "symbol": "",
+      "board": "SME",
+      "status": "OPEN",
+      "priceMin": null,
+      "priceMax": 106,
+      "lotSize": 1200,
+      "issueSizeCr": 55.08,
+      "freshIssueCr": null,
+      "ofsCr": null,
+      "openDate": "2026-12-09",
+      "closeDate": "2026-12-11",
+      "allotmentDate": "2026-12-14",
+      "refundDate": null,
+      "listingDate": "2026-12-16",
+      "registrar": null,
+      "exchange": null,
+      "about": null,
+      "strengths": [],
+      "risks": [],
+      "financials": [],
+      "valuation": null,
+      "listingPrice": null,
+      "gmp": {
+        "premium": 2,
+        "kostak": null,
+        "subjectToSauda": null,
+        "updatedAt": "11/12/2026, 1:30:33 am",
+        "history": [
+          {
+            "date": "11 Dec",
+            "premium": 2
+          }
+        ]
+      },
+      "subscription": {
+        "total": 0.7
+      }
+    },
+    {
+      "id": "incredholdings",
+      "name": "InCred Holdings",
+      "symbol": "",
+      "board": "MAINBOARD",
+      "status": "OPEN",
+      "priceMin": null,
+      "priceMax": 130,
+      "lotSize": 115,
+      "issueSizeCr": 1494.05,
+      "freshIssueCr": null,
+      "ofsCr": null,
+      "openDate": "2026-12-09",
+      "closeDate": "2026-12-11",
+      "allotmentDate": "2026-12-14",
+      "refundDate": null,
+      "listingDate": "2026-12-16",
+      "registrar": null,
+      "exchange": null,
+      "about": null,
+      "strengths": [],
+      "risks": [],
+      "financials": [],
+      "valuation": null,
+      "listingPrice": null,
+      "gmp": {
+        "premium": 1.25,
+        "kostak": null,
+        "subjectToSauda": null,
+        "updatedAt": "11/12/2026, 1:30:33 am",
+        "history": [
+          {
+            "date": "11 Dec",
+            "premium": 1.25
+          }
+        ]
+      },
+      "subscription": {
+        "total": 0.71
+      }
+    },
+    {
+      "id": "motheragrifood",
+      "name": "Mother Agri Food",
+      "symbol": "",
+      "board": "SME",
+      "status": "OPEN",
+      "priceMin": null,
+      "priceMax": 42,
+      "lotSize": 3000,
+      "issueSizeCr": 26.57,
+      "freshIssueCr": null,
+      "ofsCr": null,
+      "openDate": "2026-12-08",
+      "closeDate": "2026-12-10",
+      "allotmentDate": "2026-12-11",
+      "refundDate": null,
+      "listingDate": "2026-12-15",
+      "registrar": null,
+      "exchange": null,
+      "about": null,
+      "strengths": [],
+      "risks": [],
+      "financials": [],
+      "valuation": null,
+      "listingPrice": null,
+      "gmp": null,
+      "subscription": {
+        "total": 3.79
+      }
+    },
+    {
+      "id": "milestonegears",
+      "name": "Milestone Gears",
+      "symbol": "",
+      "board": "MAINBOARD",
+      "status": "OPEN",
+      "priceMin": null,
+      "priceMax": 222,
+      "lotSize": 67,
+      "issueSizeCr": 975,
+      "freshIssueCr": null,
+      "ofsCr": null,
+      "openDate": "2026-12-08",
+      "closeDate": "2026-12-10",
+      "allotmentDate": "2026-12-11",
+      "refundDate": null,
+      "listingDate": "2026-12-15",
+      "registrar": null,
+      "exchange": null,
+      "about": null,
+      "strengths": [],
+      "risks": [],
+      "financials": [],
+      "valuation": null,
+      "listingPrice": null,
+      "gmp": {
+        "premium": 1,
+        "kostak": null,
+        "subjectToSauda": null,
+        "updatedAt": "11/12/2026, 1:30:33 am",
+        "history": [
+          {
+            "date": "11 Dec",
+            "premium": 1
+          }
+        ]
+      },
+      "subscription": {
+        "total": 1.06
       }
     },
     {
@@ -608,10 +569,10 @@
       "valuation": null,
       "listingPrice": null,
       "gmp": {
-        "premium": 24,
+        "premium": 21,
         "kostak": null,
         "subjectToSauda": null,
-        "updatedAt": "10/12/2026, 8:58:38 am",
+        "updatedAt": "11/12/2026, 1:30:33 am",
         "history": [
           {
             "date": "3 Dec",
@@ -644,41 +605,15 @@
           {
             "date": "10 Dec",
             "premium": 24
+          },
+          {
+            "date": "11 Dec",
+            "premium": 21
           }
         ]
       },
       "subscription": {
-        "total": 5.81
-      }
-    },
-    {
-      "id": "motheragrifood",
-      "name": "Mother Agri Food",
-      "symbol": "",
-      "board": "SME",
-      "status": "OPEN",
-      "priceMin": null,
-      "priceMax": 42,
-      "lotSize": 3000,
-      "issueSizeCr": 26.57,
-      "freshIssueCr": null,
-      "ofsCr": null,
-      "openDate": "2026-12-08",
-      "closeDate": "2026-12-10",
-      "allotmentDate": "2026-12-11",
-      "refundDate": null,
-      "listingDate": "2026-12-15",
-      "registrar": null,
-      "exchange": null,
-      "about": null,
-      "strengths": [],
-      "risks": [],
-      "financials": [],
-      "valuation": null,
-      "listingPrice": null,
-      "gmp": null,
-      "subscription": {
-        "total": 0.63
+        "total": 83.03
       }
     },
     {
@@ -731,47 +666,6 @@
       }
     },
     {
-      "id": "gujaratvictoryforging",
-      "name": "Gujarat Victory Forging",
-      "symbol": "",
-      "board": "MAINBOARD",
-      "status": "CLOSED",
-      "priceMin": null,
-      "priceMax": 152,
-      "lotSize": 98,
-      "issueSizeCr": 281.2,
-      "freshIssueCr": null,
-      "ofsCr": null,
-      "openDate": "2026-12-07",
-      "closeDate": "2026-12-09",
-      "allotmentDate": "2026-12-10",
-      "refundDate": null,
-      "listingDate": "2026-12-14",
-      "registrar": null,
-      "exchange": null,
-      "about": null,
-      "strengths": [],
-      "risks": [],
-      "financials": [],
-      "valuation": null,
-      "listingPrice": null,
-      "gmp": {
-        "premium": 0.5,
-        "kostak": null,
-        "subjectToSauda": null,
-        "updatedAt": "10/12/2026, 8:58:38 am",
-        "history": [
-          {
-            "date": "10 Dec",
-            "premium": 0.5
-          }
-        ]
-      },
-      "subscription": {
-        "total": 2.98
-      }
-    },
-    {
       "id": "shreyasfabtech",
       "name": "Shreyas Fabtech",
       "symbol": "",
@@ -800,10 +694,14 @@
         "premium": 3,
         "kostak": null,
         "subjectToSauda": null,
-        "updatedAt": "10/12/2026, 8:58:38 am",
+        "updatedAt": "11/12/2026, 1:30:33 am",
         "history": [
           {
             "date": "10 Dec",
+            "premium": 3
+          },
+          {
+            "date": "11 Dec",
             "premium": 3
           }
         ]
@@ -841,10 +739,14 @@
         "premium": 1,
         "kostak": null,
         "subjectToSauda": null,
-        "updatedAt": "10/12/2026, 8:58:38 am",
+        "updatedAt": "11/12/2026, 1:30:33 am",
         "history": [
           {
             "date": "10 Dec",
+            "premium": 1
+          },
+          {
+            "date": "11 Dec",
             "premium": 1
           }
         ]
@@ -854,15 +756,60 @@
       }
     },
     {
-      "id": "travelstacktech",
-      "name": "Travelstack Tech",
+      "id": "gujaratvictoryforging",
+      "name": "Gujarat Victory Forging",
       "symbol": "",
       "board": "MAINBOARD",
       "status": "CLOSED",
       "priceMin": null,
-      "priceMax": 175,
-      "lotSize": 85,
-      "issueSizeCr": 662.65,
+      "priceMax": 152,
+      "lotSize": 98,
+      "issueSizeCr": 281.2,
+      "freshIssueCr": null,
+      "ofsCr": null,
+      "openDate": "2026-12-07",
+      "closeDate": "2026-12-09",
+      "allotmentDate": "2026-12-10",
+      "refundDate": null,
+      "listingDate": "2026-12-14",
+      "registrar": null,
+      "exchange": null,
+      "about": null,
+      "strengths": [],
+      "risks": [],
+      "financials": [],
+      "valuation": null,
+      "listingPrice": null,
+      "gmp": {
+        "premium": 0.5,
+        "kostak": null,
+        "subjectToSauda": null,
+        "updatedAt": "11/12/2026, 1:30:33 am",
+        "history": [
+          {
+            "date": "10 Dec",
+            "premium": 0.5
+          },
+          {
+            "date": "11 Dec",
+            "premium": 0.5
+          }
+        ]
+      },
+      "subscription": {
+        "total": 2.98
+      }
+    },
+    {
+      "id": "tmctransformers",
+      "name": "Tmc Transformers (India)",
+      "symbol": "",
+      "board": "MAINBOARD",
+      "status": "CLOSED",
+      "priceMin": null,
+      "priceMax": 642,
+      "lotSize": 23,
+      "issueSizeCr": 550,
       "freshIssueCr": null,
       "ofsCr": null,
       "openDate": "2026-12-04",
@@ -878,9 +825,77 @@
       "financials": [],
       "valuation": null,
       "listingPrice": null,
-      "gmp": null,
+      "gmp": {
+        "premium": 14,
+        "kostak": null,
+        "subjectToSauda": null,
+        "updatedAt": "11/12/2026, 1:30:33 am",
+        "history": [
+          {
+            "date": "9 Dec",
+            "premium": 5
+          },
+          {
+            "date": "10 Dec",
+            "premium": 4
+          },
+          {
+            "date": "11 Dec",
+            "premium": 14
+          }
+        ]
+      },
       "subscription": {
-        "total": 0.96
+        "total": 3.5
+      }
+    },
+    {
+      "id": "integrismedtech",
+      "name": "Integris Medtech",
+      "symbol": "",
+      "board": "MAINBOARD",
+      "status": "CLOSED",
+      "priceMin": null,
+      "priceMax": 473,
+      "lotSize": 31,
+      "issueSizeCr": 1112.6,
+      "freshIssueCr": null,
+      "ofsCr": null,
+      "openDate": "2026-12-04",
+      "closeDate": "2026-12-08",
+      "allotmentDate": "2026-12-09",
+      "refundDate": null,
+      "listingDate": "2026-12-11",
+      "registrar": null,
+      "exchange": null,
+      "about": null,
+      "strengths": [],
+      "risks": [],
+      "financials": [],
+      "valuation": null,
+      "listingPrice": null,
+      "gmp": {
+        "premium": 12,
+        "kostak": null,
+        "subjectToSauda": null,
+        "updatedAt": "11/12/2026, 1:30:33 am",
+        "history": [
+          {
+            "date": "9 Dec",
+            "premium": 3
+          },
+          {
+            "date": "10 Dec",
+            "premium": 4
+          },
+          {
+            "date": "11 Dec",
+            "premium": 12
+          }
+        ]
+      },
+      "subscription": {
+        "total": 1.97
       }
     },
     {
@@ -914,15 +929,15 @@
       }
     },
     {
-      "id": "integrismedtech",
-      "name": "Integris Medtech",
+      "id": "travelstacktech",
+      "name": "Travelstack Tech",
       "symbol": "",
       "board": "MAINBOARD",
       "status": "CLOSED",
       "priceMin": null,
-      "priceMax": 473,
-      "lotSize": 31,
-      "issueSizeCr": 1112.6,
+      "priceMax": 175,
+      "lotSize": 85,
+      "issueSizeCr": 662.65,
       "freshIssueCr": null,
       "ofsCr": null,
       "openDate": "2026-12-04",
@@ -938,69 +953,9 @@
       "financials": [],
       "valuation": null,
       "listingPrice": null,
-      "gmp": {
-        "premium": 4,
-        "kostak": null,
-        "subjectToSauda": null,
-        "updatedAt": "10/12/2026, 8:58:38 am",
-        "history": [
-          {
-            "date": "9 Dec",
-            "premium": 3
-          },
-          {
-            "date": "10 Dec",
-            "premium": 4
-          }
-        ]
-      },
+      "gmp": null,
       "subscription": {
-        "total": 1.97
-      }
-    },
-    {
-      "id": "tmctransformers",
-      "name": "Tmc Transformers (India)",
-      "symbol": "",
-      "board": "MAINBOARD",
-      "status": "CLOSED",
-      "priceMin": null,
-      "priceMax": 642,
-      "lotSize": 23,
-      "issueSizeCr": 549.79,
-      "freshIssueCr": null,
-      "ofsCr": null,
-      "openDate": "2026-12-04",
-      "closeDate": "2026-12-08",
-      "allotmentDate": "2026-12-09",
-      "refundDate": null,
-      "listingDate": "2026-12-11",
-      "registrar": null,
-      "exchange": null,
-      "about": null,
-      "strengths": [],
-      "risks": [],
-      "financials": [],
-      "valuation": null,
-      "listingPrice": null,
-      "gmp": {
-        "premium": 4,
-        "kostak": null,
-        "subjectToSauda": null,
-        "updatedAt": "10/12/2026, 8:58:38 am",
-        "history": [
-          {
-            "date": "9 Dec",
-            "premium": 5
-          },
-          {
-            "date": "10 Dec",
-            "premium": 4
-          }
-        ]
-      },
-      "subscription": {
-        "total": 3.5
+        "total": 0.96
       }
     },
     {
@@ -1032,7 +987,7 @@
         "premium": 213,
         "kostak": null,
         "subjectToSauda": null,
-        "updatedAt": "10/12/2026, 8:58:38 am",
+        "updatedAt": "11/12/2026, 1:30:33 am",
         "history": [
           {
             "date": "8 Dec",
@@ -1044,6 +999,10 @@
           },
           {
             "date": "10 Dec",
+            "premium": 213
+          },
+          {
+            "date": "11 Dec",
             "premium": 213
           }
         ]
@@ -1081,7 +1040,7 @@
         "premium": 2.5,
         "kostak": null,
         "subjectToSauda": null,
-        "updatedAt": "10/12/2026, 8:58:38 am",
+        "updatedAt": "11/12/2026, 1:30:33 am",
         "history": [
           {
             "date": "28 Nov",
@@ -1134,6 +1093,10 @@
           {
             "date": "10 Dec",
             "premium": 2.5
+          },
+          {
+            "date": "11 Dec",
+            "premium": 2.5
           }
         ]
       },
@@ -1170,7 +1133,7 @@
         "premium": 12.75,
         "kostak": null,
         "subjectToSauda": null,
-        "updatedAt": "10/12/2026, 8:58:38 am",
+        "updatedAt": "11/12/2026, 1:30:33 am",
         "history": [
           {
             "date": "5 Dec",
@@ -1194,6 +1157,10 @@
           },
           {
             "date": "10 Dec",
+            "premium": 12.75
+          },
+          {
+            "date": "11 Dec",
             "premium": 12.75
           }
         ]
@@ -1231,7 +1198,7 @@
         "premium": 1.3,
         "kostak": null,
         "subjectToSauda": null,
-        "updatedAt": "10/12/2026, 8:58:38 am",
+        "updatedAt": "11/12/2026, 1:30:33 am",
         "history": [
           {
             "date": "5 Dec",
@@ -1256,80 +1223,15 @@
           {
             "date": "10 Dec",
             "premium": 1.3
+          },
+          {
+            "date": "11 Dec",
+            "premium": 1.3
           }
         ]
       },
       "subscription": {
         "total": 0.7
-      }
-    },
-    {
-      "id": "ajpackaging",
-      "name": "A J Packaging",
-      "symbol": "",
-      "board": "SME",
-      "status": "LISTED",
-      "priceMin": null,
-      "priceMax": 180,
-      "lotSize": 800,
-      "issueSizeCr": 54,
-      "freshIssueCr": null,
-      "ofsCr": null,
-      "openDate": "2026-12-01",
-      "closeDate": "2026-12-03",
-      "allotmentDate": "2026-12-04",
-      "refundDate": null,
-      "listingDate": "2026-12-08",
-      "registrar": null,
-      "exchange": null,
-      "about": null,
-      "strengths": [],
-      "risks": [],
-      "financials": [],
-      "valuation": null,
-      "listingPrice": null,
-      "gmp": {
-        "premium": 13,
-        "kostak": null,
-        "subjectToSauda": null,
-        "updatedAt": "10/12/2026, 8:58:38 am",
-        "history": [
-          {
-            "date": "3 Dec",
-            "premium": 14
-          },
-          {
-            "date": "4 Dec",
-            "premium": 10
-          },
-          {
-            "date": "5 Dec",
-            "premium": 8
-          },
-          {
-            "date": "6 Dec",
-            "premium": 10
-          },
-          {
-            "date": "7 Dec",
-            "premium": 9
-          },
-          {
-            "date": "8 Dec",
-            "premium": 13
-          },
-          {
-            "date": "9 Dec",
-            "premium": 13
-          },
-          {
-            "date": "10 Dec",
-            "premium": 13
-          }
-        ]
-      },
-      "subscription": {
-        "total": 28.56
       }
     },
     {
@@ -1361,7 +1263,7 @@
         "premium": 13,
         "kostak": null,
         "subjectToSauda": null,
-        "updatedAt": "10/12/2026, 8:58:38 am",
+        "updatedAt": "11/12/2026, 1:30:33 am",
         "history": [
           {
             "date": "3 Dec",
@@ -1394,11 +1296,88 @@
           {
             "date": "10 Dec",
             "premium": 13
+          },
+          {
+            "date": "11 Dec",
+            "premium": 13
           }
         ]
       },
       "subscription": {
         "total": 218.26
+      }
+    },
+    {
+      "id": "ajpackaging",
+      "name": "A J Packaging",
+      "symbol": "",
+      "board": "SME",
+      "status": "LISTED",
+      "priceMin": null,
+      "priceMax": 180,
+      "lotSize": 800,
+      "issueSizeCr": 54,
+      "freshIssueCr": null,
+      "ofsCr": null,
+      "openDate": "2026-12-01",
+      "closeDate": "2026-12-03",
+      "allotmentDate": "2026-12-04",
+      "refundDate": null,
+      "listingDate": "2026-12-08",
+      "registrar": null,
+      "exchange": null,
+      "about": null,
+      "strengths": [],
+      "risks": [],
+      "financials": [],
+      "valuation": null,
+      "listingPrice": null,
+      "gmp": {
+        "premium": 13,
+        "kostak": null,
+        "subjectToSauda": null,
+        "updatedAt": "11/12/2026, 1:30:33 am",
+        "history": [
+          {
+            "date": "3 Dec",
+            "premium": 14
+          },
+          {
+            "date": "4 Dec",
+            "premium": 10
+          },
+          {
+            "date": "5 Dec",
+            "premium": 8
+          },
+          {
+            "date": "6 Dec",
+            "premium": 10
+          },
+          {
+            "date": "7 Dec",
+            "premium": 9
+          },
+          {
+            "date": "8 Dec",
+            "premium": 13
+          },
+          {
+            "date": "9 Dec",
+            "premium": 13
+          },
+          {
+            "date": "10 Dec",
+            "premium": 13
+          },
+          {
+            "date": "11 Dec",
+            "premium": 13
+          }
+        ]
+      },
+      "subscription": {
+        "total": 28.56
       }
     },
     {
@@ -1460,7 +1439,7 @@
         "premium": 1.5,
         "kostak": null,
         "subjectToSauda": null,
-        "updatedAt": "10/12/2026, 8:58:38 am",
+        "updatedAt": "11/12/2026, 1:30:33 am",
         "history": [
           {
             "date": "1 Dec",
@@ -1496,6 +1475,10 @@
           },
           {
             "date": "10 Dec",
+            "premium": 1.5
+          },
+          {
+            "date": "11 Dec",
             "premium": 1.5
           }
         ]
@@ -1533,7 +1516,7 @@
         "premium": 1,
         "kostak": null,
         "subjectToSauda": null,
-        "updatedAt": "10/12/2026, 8:58:38 am",
+        "updatedAt": "11/12/2026, 1:30:33 am",
         "history": [
           {
             "date": "28 Nov",
@@ -1578,6 +1561,10 @@
           {
             "date": "10 Dec",
             "premium": 1
+          },
+          {
+            "date": "11 Dec",
+            "premium": 1
           }
         ]
       },
@@ -1614,7 +1601,7 @@
         "premium": 23,
         "kostak": null,
         "subjectToSauda": null,
-        "updatedAt": "10/12/2026, 8:58:38 am",
+        "updatedAt": "11/12/2026, 1:30:33 am",
         "history": [
           {
             "date": "24 Nov",
@@ -1675,6 +1662,10 @@
           {
             "date": "10 Dec",
             "premium": 23
+          },
+          {
+            "date": "11 Dec",
+            "premium": 23
           }
         ]
       },
@@ -1711,7 +1702,7 @@
         "premium": 0.7,
         "kostak": null,
         "subjectToSauda": null,
-        "updatedAt": "10/12/2026, 8:58:38 am",
+        "updatedAt": "11/12/2026, 1:30:33 am",
         "history": [
           {
             "date": "26 Nov",
@@ -1756,6 +1747,10 @@
           {
             "date": "10 Dec",
             "premium": 0.7
+          },
+          {
+            "date": "11 Dec",
+            "premium": 0.7
           }
         ]
       },
@@ -1792,7 +1787,7 @@
         "premium": 17,
         "kostak": null,
         "subjectToSauda": null,
-        "updatedAt": "10/12/2026, 8:58:38 am",
+        "updatedAt": "11/12/2026, 1:30:33 am",
         "history": [
           {
             "date": "21 Nov",
@@ -1856,6 +1851,10 @@
           },
           {
             "date": "10 Dec",
+            "premium": 17
+          },
+          {
+            "date": "11 Dec",
             "premium": 17
           }
         ]
@@ -1923,7 +1922,7 @@
         "premium": 1,
         "kostak": null,
         "subjectToSauda": null,
-        "updatedAt": "10/12/2026, 8:58:38 am",
+        "updatedAt": "11/12/2026, 1:30:33 am",
         "history": [
           {
             "date": "5 Nov",
@@ -2048,41 +2047,15 @@
           {
             "date": "10 Dec",
             "premium": 1
+          },
+          {
+            "date": "11 Dec",
+            "premium": 1
           }
         ]
       },
       "subscription": {
         "total": 1.9
-      }
-    },
-    {
-      "id": "vectrasenprocon",
-      "name": "Vectras Enprocon",
-      "symbol": "",
-      "board": "SME",
-      "status": "LISTED",
-      "priceMin": null,
-      "priceMax": 105,
-      "lotSize": 1200,
-      "issueSizeCr": 53.05,
-      "freshIssueCr": null,
-      "ofsCr": null,
-      "openDate": "2026-10-30",
-      "closeDate": "2026-11-03",
-      "allotmentDate": "2026-11-04",
-      "refundDate": null,
-      "listingDate": "2026-11-06",
-      "registrar": null,
-      "exchange": null,
-      "about": null,
-      "strengths": [],
-      "risks": [],
-      "financials": [],
-      "valuation": null,
-      "listingPrice": null,
-      "gmp": null,
-      "subscription": {
-        "total": 4.2
       }
     },
     {
@@ -2114,7 +2087,7 @@
         "premium": 105,
         "kostak": null,
         "subjectToSauda": null,
-        "updatedAt": "10/12/2026, 8:58:38 am",
+        "updatedAt": "11/12/2026, 1:30:33 am",
         "history": [
           {
             "date": "4 Nov",
@@ -2243,11 +2216,238 @@
           {
             "date": "10 Dec",
             "premium": 105
+          },
+          {
+            "date": "11 Dec",
+            "premium": 105
           }
         ]
       },
       "subscription": {
         "total": 536.8
+      }
+    },
+    {
+      "id": "johnsoncabelectricals",
+      "name": "Johnsoncab Electricals",
+      "symbol": "",
+      "board": "SME",
+      "status": "LISTED",
+      "priceMin": null,
+      "priceMax": 200,
+      "lotSize": 600,
+      "issueSizeCr": 56.02,
+      "freshIssueCr": null,
+      "ofsCr": null,
+      "openDate": "2026-10-30",
+      "closeDate": "2026-11-03",
+      "allotmentDate": "2026-11-04",
+      "refundDate": null,
+      "listingDate": "2026-11-06",
+      "registrar": null,
+      "exchange": null,
+      "about": null,
+      "strengths": [],
+      "risks": [],
+      "financials": [],
+      "valuation": null,
+      "listingPrice": null,
+      "gmp": {
+        "premium": 8,
+        "kostak": null,
+        "subjectToSauda": null,
+        "updatedAt": "11/12/2026, 1:30:33 am",
+        "history": [
+          {
+            "date": "28 Oct",
+            "premium": 9
+          },
+          {
+            "date": "29 Oct",
+            "premium": 11
+          },
+          {
+            "date": "30 Oct",
+            "premium": 10
+          },
+          {
+            "date": "31 Oct",
+            "premium": 5
+          },
+          {
+            "date": "1 Nov",
+            "premium": 5
+          },
+          {
+            "date": "2 Nov",
+            "premium": 10
+          },
+          {
+            "date": "3 Nov",
+            "premium": 8
+          },
+          {
+            "date": "4 Nov",
+            "premium": 8
+          },
+          {
+            "date": "5 Nov",
+            "premium": 8
+          },
+          {
+            "date": "6 Nov",
+            "premium": 8
+          },
+          {
+            "date": "7 Nov",
+            "premium": 8
+          },
+          {
+            "date": "8 Nov",
+            "premium": 8
+          },
+          {
+            "date": "9 Nov",
+            "premium": 8
+          },
+          {
+            "date": "10 Nov",
+            "premium": 8
+          },
+          {
+            "date": "11 Nov",
+            "premium": 8
+          },
+          {
+            "date": "12 Nov",
+            "premium": 8
+          },
+          {
+            "date": "13 Nov",
+            "premium": 8
+          },
+          {
+            "date": "14 Nov",
+            "premium": 8
+          },
+          {
+            "date": "15 Nov",
+            "premium": 8
+          },
+          {
+            "date": "16 Nov",
+            "premium": 8
+          },
+          {
+            "date": "17 Nov",
+            "premium": 8
+          },
+          {
+            "date": "18 Nov",
+            "premium": 8
+          },
+          {
+            "date": "19 Nov",
+            "premium": 8
+          },
+          {
+            "date": "20 Nov",
+            "premium": 8
+          },
+          {
+            "date": "21 Nov",
+            "premium": 8
+          },
+          {
+            "date": "22 Nov",
+            "premium": 8
+          },
+          {
+            "date": "23 Nov",
+            "premium": 8
+          },
+          {
+            "date": "24 Nov",
+            "premium": 8
+          },
+          {
+            "date": "25 Nov",
+            "premium": 8
+          },
+          {
+            "date": "26 Nov",
+            "premium": 8
+          },
+          {
+            "date": "27 Nov",
+            "premium": 8
+          },
+          {
+            "date": "28 Nov",
+            "premium": 8
+          },
+          {
+            "date": "29 Nov",
+            "premium": 8
+          },
+          {
+            "date": "30 Nov",
+            "premium": 8
+          },
+          {
+            "date": "1 Dec",
+            "premium": 8
+          },
+          {
+            "date": "8 Dec",
+            "premium": 8
+          },
+          {
+            "date": "9 Dec",
+            "premium": 8
+          },
+          {
+            "date": "10 Dec",
+            "premium": 8
+          },
+          {
+            "date": "11 Dec",
+            "premium": 8
+          }
+        ]
+      },
+      "subscription": {
+        "total": 23.82
+      }
+    },
+    {
+      "id": "vectrasenprocon",
+      "name": "Vectras Enprocon",
+      "symbol": "",
+      "board": "SME",
+      "status": "LISTED",
+      "priceMin": null,
+      "priceMax": 105,
+      "lotSize": 1200,
+      "issueSizeCr": 53.05,
+      "freshIssueCr": null,
+      "ofsCr": null,
+      "openDate": "2026-10-30",
+      "closeDate": "2026-11-03",
+      "allotmentDate": "2026-11-04",
+      "refundDate": null,
+      "listingDate": "2026-11-06",
+      "registrar": null,
+      "exchange": null,
+      "about": null,
+      "strengths": [],
+      "risks": [],
+      "financials": [],
+      "valuation": null,
+      "listingPrice": null,
+      "gmp": null,
+      "subscription": {
+        "total": 4.2
       }
     },
     {
@@ -2413,195 +2613,6 @@
       },
       "subscription": {
         "total": 248.58
-      }
-    },
-    {
-      "id": "johnsoncabelectricals",
-      "name": "Johnsoncab Electricals",
-      "symbol": "",
-      "board": "SME",
-      "status": "LISTED",
-      "priceMin": null,
-      "priceMax": 200,
-      "lotSize": 600,
-      "issueSizeCr": 56.02,
-      "freshIssueCr": null,
-      "ofsCr": null,
-      "openDate": "2026-10-30",
-      "closeDate": "2026-11-03",
-      "allotmentDate": "2026-11-04",
-      "refundDate": null,
-      "listingDate": "2026-11-06",
-      "registrar": null,
-      "exchange": null,
-      "about": null,
-      "strengths": [],
-      "risks": [],
-      "financials": [],
-      "valuation": null,
-      "listingPrice": null,
-      "gmp": {
-        "premium": 8,
-        "kostak": null,
-        "subjectToSauda": null,
-        "updatedAt": "10/12/2026, 8:58:38 am",
-        "history": [
-          {
-            "date": "28 Oct",
-            "premium": 9
-          },
-          {
-            "date": "29 Oct",
-            "premium": 11
-          },
-          {
-            "date": "30 Oct",
-            "premium": 10
-          },
-          {
-            "date": "31 Oct",
-            "premium": 5
-          },
-          {
-            "date": "1 Nov",
-            "premium": 5
-          },
-          {
-            "date": "2 Nov",
-            "premium": 10
-          },
-          {
-            "date": "3 Nov",
-            "premium": 8
-          },
-          {
-            "date": "4 Nov",
-            "premium": 8
-          },
-          {
-            "date": "5 Nov",
-            "premium": 8
-          },
-          {
-            "date": "6 Nov",
-            "premium": 8
-          },
-          {
-            "date": "7 Nov",
-            "premium": 8
-          },
-          {
-            "date": "8 Nov",
-            "premium": 8
-          },
-          {
-            "date": "9 Nov",
-            "premium": 8
-          },
-          {
-            "date": "10 Nov",
-            "premium": 8
-          },
-          {
-            "date": "11 Nov",
-            "premium": 8
-          },
-          {
-            "date": "12 Nov",
-            "premium": 8
-          },
-          {
-            "date": "13 Nov",
-            "premium": 8
-          },
-          {
-            "date": "14 Nov",
-            "premium": 8
-          },
-          {
-            "date": "15 Nov",
-            "premium": 8
-          },
-          {
-            "date": "16 Nov",
-            "premium": 8
-          },
-          {
-            "date": "17 Nov",
-            "premium": 8
-          },
-          {
-            "date": "18 Nov",
-            "premium": 8
-          },
-          {
-            "date": "19 Nov",
-            "premium": 8
-          },
-          {
-            "date": "20 Nov",
-            "premium": 8
-          },
-          {
-            "date": "21 Nov",
-            "premium": 8
-          },
-          {
-            "date": "22 Nov",
-            "premium": 8
-          },
-          {
-            "date": "23 Nov",
-            "premium": 8
-          },
-          {
-            "date": "24 Nov",
-            "premium": 8
-          },
-          {
-            "date": "25 Nov",
-            "premium": 8
-          },
-          {
-            "date": "26 Nov",
-            "premium": 8
-          },
-          {
-            "date": "27 Nov",
-            "premium": 8
-          },
-          {
-            "date": "28 Nov",
-            "premium": 8
-          },
-          {
-            "date": "29 Nov",
-            "premium": 8
-          },
-          {
-            "date": "30 Nov",
-            "premium": 8
-          },
-          {
-            "date": "1 Dec",
-            "premium": 8
-          },
-          {
-            "date": "8 Dec",
-            "premium": 8
-          },
-          {
-            "date": "9 Dec",
-            "premium": 8
-          },
-          {
-            "date": "10 Dec",
-            "premium": 8
-          }
-        ]
-      },
-      "subscription": {
-        "total": 23.82
       }
     },
     {
