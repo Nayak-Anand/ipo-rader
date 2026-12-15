@@ -1,93 +1,6 @@
 {
-  "updatedAt": "2026-12-15T02:27:30.625Z",
+  "updatedAt": "2026-12-15T22:01:48.321Z",
   "ipos": [
-    {
-      "id": "atomberg",
-      "name": "Atomberg Technologies Limited",
-      "symbol": "ATOMBERG",
-      "board": "MAINBOARD",
-      "status": "OPEN",
-      "priceMin": 120,
-      "priceMax": 127,
-      "lotSize": 118,
-      "issueSizeCr": 733.25,
-      "freshIssueCr": null,
-      "ofsCr": null,
-      "openDate": "2026-12-11",
-      "closeDate": "2026-12-15",
-      "allotmentDate": "2026-12-16",
-      "refundDate": null,
-      "listingDate": "2026-12-18",
-      "registrar": null,
-      "exchange": "NSE",
-      "about": null,
-      "strengths": [],
-      "risks": [],
-      "financials": [],
-      "valuation": null,
-      "listingPrice": null,
-      "gmp": {
-        "premium": 52,
-        "kostak": null,
-        "subjectToSauda": null,
-        "updatedAt": "15/12/2026, 7:57:30 am",
-        "history": [
-          {
-            "date": "11 Dec",
-            "premium": 52.5
-          },
-          {
-            "date": "12 Dec",
-            "premium": 59
-          },
-          {
-            "date": "13 Dec",
-            "premium": 65
-          },
-          {
-            "date": "14 Dec",
-            "premium": 65
-          },
-          {
-            "date": "15 Dec",
-            "premium": 52
-          }
-        ]
-      },
-      "subscription": {
-        "total": 11.19
-      }
-    },
-    {
-      "id": "prismoyo",
-      "name": "Oravel Stays Limited",
-      "symbol": "PRISMOYO",
-      "board": "MAINBOARD",
-      "status": "OPEN",
-      "priceMin": 12,
-      "priceMax": 13,
-      "lotSize": null,
-      "issueSizeCr": 1996.63,
-      "freshIssueCr": null,
-      "ofsCr": null,
-      "openDate": "2026-12-11",
-      "closeDate": "2026-12-15",
-      "allotmentDate": null,
-      "refundDate": null,
-      "listingDate": null,
-      "registrar": null,
-      "exchange": "NSE",
-      "about": null,
-      "strengths": [],
-      "risks": [],
-      "financials": [],
-      "valuation": null,
-      "listingPrice": null,
-      "gmp": null,
-      "subscription": {
-        "total": 0.55
-      }
-    },
     {
       "id": "add",
       "name": "Alps Digital Devices Limited",
@@ -114,7 +27,9 @@
       "valuation": null,
       "listingPrice": null,
       "gmp": null,
-      "subscription": null
+      "subscription": {
+        "total": 1.33
+      }
     },
     {
       "id": "dasra",
@@ -145,26 +60,32 @@
         "premium": 25,
         "kostak": null,
         "subjectToSauda": null,
-        "updatedAt": "15/12/2026, 7:57:30 am",
+        "updatedAt": "16/12/2026, 3:31:48 am",
         "history": [
           {
             "date": "15 Dec",
             "premium": 25
+          },
+          {
+            "date": "16 Dec",
+            "premium": 25
           }
         ]
       },
-      "subscription": null
+      "subscription": {
+        "total": 0.33
+      }
     },
     {
       "id": "sillverton",
       "name": "Sillverton Industries Limited",
       "symbol": "SILLVERTON",
       "board": "MAINBOARD",
-      "status": "UPCOMING",
+      "status": "OPEN",
       "priceMin": 68,
       "priceMax": 72,
       "lotSize": 208,
-      "issueSizeCr": 440.05,
+      "issueSizeCr": 305.05,
       "freshIssueCr": null,
       "ofsCr": null,
       "openDate": "2026-12-16",
@@ -181,29 +102,35 @@
       "valuation": null,
       "listingPrice": null,
       "gmp": {
-        "premium": 9,
+        "premium": 10,
         "kostak": null,
         "subjectToSauda": null,
-        "updatedAt": "15/12/2026, 7:57:30 am",
+        "updatedAt": "16/12/2026, 3:31:48 am",
         "history": [
           {
             "date": "15 Dec",
             "premium": 9
+          },
+          {
+            "date": "16 Dec",
+            "premium": 10
           }
         ]
       },
-      "subscription": null
+      "subscription": {
+        "total": 0
+      }
     },
     {
       "id": "svatantra",
       "name": "Svatantra Microfin Limited",
       "symbol": "SVATANTRA",
       "board": "MAINBOARD",
-      "status": "UPCOMING",
+      "status": "OPEN",
       "priceMin": 104,
       "priceMax": 110,
       "lotSize": 136,
-      "issueSizeCr": 2238.38,
+      "issueSizeCr": 1571.11,
       "freshIssueCr": null,
       "ofsCr": null,
       "openDate": "2026-12-16",
@@ -211,6 +138,157 @@
       "allotmentDate": "2026-12-21",
       "refundDate": null,
       "listingDate": "2026-12-23",
+      "registrar": null,
+      "exchange": "NSE",
+      "about": null,
+      "strengths": [],
+      "risks": [],
+      "financials": [],
+      "valuation": null,
+      "listingPrice": null,
+      "gmp": {
+        "premium": 2,
+        "kostak": null,
+        "subjectToSauda": null,
+        "updatedAt": "16/12/2026, 3:31:48 am",
+        "history": [
+          {
+            "date": "15 Dec",
+            "premium": 5
+          },
+          {
+            "date": "16 Dec",
+            "premium": 2
+          }
+        ]
+      },
+      "subscription": {
+        "total": 0
+      }
+    },
+    {
+      "id": "applcontnr",
+      "name": "APPL Containers Limited",
+      "symbol": "APPLCONTNR",
+      "board": "MAINBOARD",
+      "status": "UPCOMING",
+      "priceMin": 774,
+      "priceMax": 819,
+      "lotSize": 18,
+      "issueSizeCr": 306.72,
+      "freshIssueCr": null,
+      "ofsCr": null,
+      "openDate": "2026-12-17",
+      "closeDate": "2026-12-21",
+      "allotmentDate": "2026-12-22",
+      "refundDate": null,
+      "listingDate": "2026-12-24",
+      "registrar": null,
+      "exchange": "NSE",
+      "about": null,
+      "strengths": [],
+      "risks": [],
+      "financials": [],
+      "valuation": null,
+      "listingPrice": null,
+      "gmp": {
+        "premium": 24,
+        "kostak": null,
+        "subjectToSauda": null,
+        "updatedAt": "16/12/2026, 3:31:48 am",
+        "history": [
+          {
+            "date": "16 Dec",
+            "premium": 24
+          }
+        ]
+      },
+      "subscription": null
+    },
+    {
+      "id": "carlindia",
+      "name": "Carlsberg India Limited",
+      "symbol": "CARLINDIA",
+      "board": "MAINBOARD",
+      "status": "UPCOMING",
+      "priceMin": 404,
+      "priceMax": 425,
+      "lotSize": 35,
+      "issueSizeCr": 3672.8,
+      "freshIssueCr": null,
+      "ofsCr": null,
+      "openDate": "2026-12-17",
+      "closeDate": "2026-12-21",
+      "allotmentDate": "2026-12-22",
+      "refundDate": null,
+      "listingDate": "2026-12-24",
+      "registrar": null,
+      "exchange": "NSE",
+      "about": null,
+      "strengths": [],
+      "risks": [],
+      "financials": [],
+      "valuation": null,
+      "listingPrice": null,
+      "gmp": {
+        "premium": 101,
+        "kostak": null,
+        "subjectToSauda": null,
+        "updatedAt": "16/12/2026, 3:31:48 am",
+        "history": [
+          {
+            "date": "16 Dec",
+            "premium": 101
+          }
+        ]
+      },
+      "subscription": null
+    },
+    {
+      "id": "hotelpolo",
+      "name": "Hotel Polo Towers Limited",
+      "symbol": "HOTELPOLO",
+      "board": "MAINBOARD",
+      "status": "UPCOMING",
+      "priceMin": 255,
+      "priceMax": 268,
+      "lotSize": 55,
+      "issueSizeCr": 430.74,
+      "freshIssueCr": null,
+      "ofsCr": null,
+      "openDate": "2026-12-17",
+      "closeDate": "2026-12-21",
+      "allotmentDate": "2026-12-22",
+      "refundDate": null,
+      "listingDate": "2026-12-24",
+      "registrar": null,
+      "exchange": "NSE",
+      "about": null,
+      "strengths": [],
+      "risks": [],
+      "financials": [],
+      "valuation": null,
+      "listingPrice": null,
+      "gmp": null,
+      "subscription": null
+    },
+    {
+      "id": "ujinpharma",
+      "name": "Ujin Pharma Limited",
+      "symbol": "UJINPHARMA",
+      "board": "MAINBOARD",
+      "status": "UPCOMING",
+      "priceMin": 145,
+      "priceMax": 153,
+      "lotSize": 90,
+      "issueSizeCr": 293.02,
+      "freshIssueCr": null,
+      "ofsCr": null,
+      "openDate": "2026-12-17",
+      "closeDate": "2026-12-21",
+      "allotmentDate": "2026-12-22",
+      "refundDate": null,
+      "listingDate": "2026-12-24",
       "registrar": null,
       "exchange": "NSE",
       "about": null,
@@ -223,10 +301,14 @@
         "premium": 5,
         "kostak": null,
         "subjectToSauda": null,
-        "updatedAt": "15/12/2026, 7:57:30 am",
+        "updatedAt": "16/12/2026, 3:31:48 am",
         "history": [
           {
             "date": "15 Dec",
+            "premium": 5
+          },
+          {
+            "date": "16 Dec",
             "premium": 5
           }
         ]
@@ -240,9 +322,9 @@
       "board": "MAINBOARD",
       "status": "UPCOMING",
       "priceMin": null,
-      "priceMax": 0,
-      "lotSize": null,
-      "issueSizeCr": 1225,
+      "priceMax": 539,
+      "lotSize": 27,
+      "issueSizeCr": 1100,
       "freshIssueCr": null,
       "ofsCr": null,
       "openDate": "2026-12-18",
@@ -259,14 +341,18 @@
       "valuation": null,
       "listingPrice": null,
       "gmp": {
-        "premium": 210,
+        "premium": 295,
         "kostak": null,
         "subjectToSauda": null,
-        "updatedAt": "15/12/2026, 7:57:30 am",
+        "updatedAt": "16/12/2026, 3:31:48 am",
         "history": [
           {
             "date": "15 Dec",
             "premium": 210
+          },
+          {
+            "date": "16 Dec",
+            "premium": 295
           }
         ]
       },
@@ -279,8 +365,8 @@
       "board": "MAINBOARD",
       "status": "UPCOMING",
       "priceMin": null,
-      "priceMax": null,
-      "lotSize": null,
+      "priceMax": 145,
+      "lotSize": 103,
       "issueSizeCr": 750,
       "freshIssueCr": null,
       "ofsCr": null,
@@ -329,81 +415,6 @@
       "subscription": null
     },
     {
-      "id": "hotelpolotowers",
-      "name": "Hotel Polo Towers",
-      "symbol": "",
-      "board": "MAINBOARD",
-      "status": "UPCOMING",
-      "priceMin": null,
-      "priceMax": 268,
-      "lotSize": 55,
-      "issueSizeCr": 418,
-      "freshIssueCr": null,
-      "ofsCr": null,
-      "openDate": "2026-12-17",
-      "closeDate": "2026-12-21",
-      "allotmentDate": "2026-12-22",
-      "refundDate": null,
-      "listingDate": "2026-12-24",
-      "registrar": null,
-      "exchange": null,
-      "about": null,
-      "strengths": [],
-      "risks": [],
-      "financials": [],
-      "valuation": null,
-      "listingPrice": null,
-      "gmp": null,
-      "subscription": null
-    },
-    {
-      "id": "applcontainers",
-      "name": "Appl Containers",
-      "symbol": "",
-      "board": "MAINBOARD",
-      "status": "UPCOMING",
-      "priceMin": null,
-      "priceMax": 819,
-      "lotSize": 18,
-      "issueSizeCr": 306.72,
-      "freshIssueCr": null,
-      "ofsCr": null,
-      "openDate": "2026-12-17",
-      "closeDate": "2026-12-21",
-      "allotmentDate": "2026-12-22",
-      "refundDate": null,
-      "listingDate": "2026-12-24",
-      "registrar": null,
-      "exchange": null,
-      "about": null,
-      "strengths": [],
-      "risks": [],
-      "financials": [],
-      "valuation": null,
-      "listingPrice": null,
-      "gmp": {
-        "premium": 24,
-        "kostak": null,
-        "subjectToSauda": null,
-        "updatedAt": "15/12/2026, 7:57:30 am",
-        "history": [
-          {
-            "date": "13 Dec",
-            "premium": 18
-          },
-          {
-            "date": "14 Dec",
-            "premium": 18
-          },
-          {
-            "date": "15 Dec",
-            "premium": 24
-          }
-        ]
-      },
-      "subscription": null
-    },
-    {
       "id": "haritindustries",
       "name": "Harit Industries",
       "symbol": "",
@@ -432,92 +443,6 @@
       "subscription": null
     },
     {
-      "id": "ujinpharma",
-      "name": "Ujin Pharma",
-      "symbol": "",
-      "board": "MAINBOARD",
-      "status": "UPCOMING",
-      "priceMin": null,
-      "priceMax": 153,
-      "lotSize": 90,
-      "issueSizeCr": 293.02,
-      "freshIssueCr": null,
-      "ofsCr": null,
-      "openDate": "2026-12-17",
-      "closeDate": "2026-12-21",
-      "allotmentDate": "2026-12-22",
-      "refundDate": null,
-      "listingDate": "2026-12-24",
-      "registrar": null,
-      "exchange": null,
-      "about": null,
-      "strengths": [],
-      "risks": [],
-      "financials": [],
-      "valuation": null,
-      "listingPrice": null,
-      "gmp": {
-        "premium": 5,
-        "kostak": null,
-        "subjectToSauda": null,
-        "updatedAt": "15/12/2026, 7:57:30 am",
-        "history": [
-          {
-            "date": "15 Dec",
-            "premium": 5
-          }
-        ]
-      },
-      "subscription": null
-    },
-    {
-      "id": "carlsberg",
-      "name": "Carlsberg India",
-      "symbol": "",
-      "board": "MAINBOARD",
-      "status": "UPCOMING",
-      "priceMin": null,
-      "priceMax": 425,
-      "lotSize": 35,
-      "issueSizeCr": 3672.8,
-      "freshIssueCr": null,
-      "ofsCr": null,
-      "openDate": "2026-12-17",
-      "closeDate": "2026-12-21",
-      "allotmentDate": "2026-12-22",
-      "refundDate": null,
-      "listingDate": "2026-12-24",
-      "registrar": null,
-      "exchange": null,
-      "about": null,
-      "strengths": [],
-      "risks": [],
-      "financials": [],
-      "valuation": null,
-      "listingPrice": null,
-      "gmp": {
-        "premium": 99,
-        "kostak": null,
-        "subjectToSauda": null,
-        "updatedAt": "15/12/2026, 7:57:30 am",
-        "history": [
-          {
-            "date": "13 Dec",
-            "premium": 128
-          },
-          {
-            "date": "14 Dec",
-            "premium": 120
-          },
-          {
-            "date": "15 Dec",
-            "premium": 99
-          }
-        ]
-      },
-      "subscription": null
-    },
-    {
       "id": "metatechventures",
       "name": "Meta Tech Ventures",
       "symbol": "",
@@ -542,8 +467,21 @@
       "financials": [],
       "valuation": null,
       "listingPrice": null,
-      "gmp": null,
-      "subscription": null
+      "gmp": {
+        "premium": 8,
+        "kostak": null,
+        "subjectToSauda": null,
+        "updatedAt": "16/12/2026, 3:31:48 am",
+        "history": [
+          {
+            "date": "16 Dec",
+            "premium": 8
+          }
+        ]
+      },
+      "subscription": {
+        "total": 1.12
+      }
     },
     {
       "id": "paptechcorp",
@@ -571,7 +509,9 @@
       "valuation": null,
       "listingPrice": null,
       "gmp": null,
-      "subscription": null
+      "subscription": {
+        "total": 0.68
+      }
     },
     {
       "id": "govindahnutrition",
@@ -599,10 +539,10 @@
       "valuation": null,
       "listingPrice": null,
       "gmp": {
-        "premium": 34,
+        "premium": 1,
         "kostak": null,
         "subjectToSauda": null,
-        "updatedAt": "15/12/2026, 7:57:30 am",
+        "updatedAt": "16/12/2026, 3:31:48 am",
         "history": [
           {
             "date": "11 Dec",
@@ -623,11 +563,56 @@
           {
             "date": "15 Dec",
             "premium": 34
+          },
+          {
+            "date": "16 Dec",
+            "premium": 1
           }
         ]
       },
       "subscription": {
-        "total": 0.66
+        "total": 2.18
+      }
+    },
+    {
+      "id": "atombergtechnologies",
+      "name": "Atomberg Technologies",
+      "symbol": "",
+      "board": "MAINBOARD",
+      "status": "OPEN",
+      "priceMin": null,
+      "priceMax": 127,
+      "lotSize": 118,
+      "issueSizeCr": 1329.26,
+      "freshIssueCr": null,
+      "ofsCr": null,
+      "openDate": "2026-12-11",
+      "closeDate": "2026-12-15",
+      "allotmentDate": "2026-12-16",
+      "refundDate": null,
+      "listingDate": "2026-12-18",
+      "registrar": null,
+      "exchange": null,
+      "about": null,
+      "strengths": [],
+      "risks": [],
+      "financials": [],
+      "valuation": null,
+      "listingPrice": null,
+      "gmp": {
+        "premium": 57,
+        "kostak": null,
+        "subjectToSauda": null,
+        "updatedAt": "16/12/2026, 3:31:48 am",
+        "history": [
+          {
+            "date": "16 Dec",
+            "premium": 57
+          }
+        ]
+      },
+      "subscription": {
+        "total": 132.64
       }
     },
     {
@@ -656,10 +641,10 @@
       "valuation": null,
       "listingPrice": null,
       "gmp": {
-        "premium": 0.25,
+        "premium": 0.05,
         "kostak": null,
         "subjectToSauda": null,
-        "updatedAt": "15/12/2026, 7:57:30 am",
+        "updatedAt": "16/12/2026, 3:31:48 am",
         "history": [
           {
             "date": "7 Dec",
@@ -696,11 +681,15 @@
           {
             "date": "15 Dec",
             "premium": 0.25
+          },
+          {
+            "date": "16 Dec",
+            "premium": 0.05
           }
         ]
       },
       "subscription": {
-        "total": 0.87
+        "total": 1.89
       }
     },
     {
@@ -732,10 +721,14 @@
         "premium": 97,
         "kostak": null,
         "subjectToSauda": null,
-        "updatedAt": "15/12/2026, 7:57:30 am",
+        "updatedAt": "16/12/2026, 3:31:48 am",
         "history": [
           {
             "date": "15 Dec",
+            "premium": 97
+          },
+          {
+            "date": "16 Dec",
             "premium": 97
           }
         ]
@@ -770,14 +763,18 @@
       "valuation": null,
       "listingPrice": null,
       "gmp": {
-        "premium": 2.25,
+        "premium": 1.5,
         "kostak": null,
         "subjectToSauda": null,
-        "updatedAt": "15/12/2026, 7:57:30 am",
+        "updatedAt": "16/12/2026, 3:31:48 am",
         "history": [
           {
             "date": "15 Dec",
             "premium": 2.25
+          },
+          {
+            "date": "16 Dec",
+            "premium": 1.5
           }
         ]
       },
@@ -811,10 +808,10 @@
       "valuation": null,
       "listingPrice": null,
       "gmp": {
-        "premium": 0.5,
+        "premium": -3,
         "kostak": null,
         "subjectToSauda": null,
-        "updatedAt": "15/12/2026, 7:57:30 am",
+        "updatedAt": "16/12/2026, 3:31:48 am",
         "history": [
           {
             "date": "12 Dec",
@@ -831,6 +828,10 @@
           {
             "date": "15 Dec",
             "premium": 0.5
+          },
+          {
+            "date": "16 Dec",
+            "premium": -3
           }
         ]
       },
@@ -897,7 +898,7 @@
         "premium": 0.5,
         "kostak": null,
         "subjectToSauda": null,
-        "updatedAt": "15/12/2026, 7:57:30 am",
+        "updatedAt": "16/12/2026, 3:31:48 am",
         "history": [
           {
             "date": "12 Dec",
@@ -913,6 +914,10 @@
           },
           {
             "date": "15 Dec",
+            "premium": 0.5
+          },
+          {
+            "date": "16 Dec",
             "premium": 0.5
           }
         ]
@@ -950,7 +955,7 @@
         "premium": 1,
         "kostak": null,
         "subjectToSauda": null,
-        "updatedAt": "15/12/2026, 7:57:30 am",
+        "updatedAt": "16/12/2026, 3:31:48 am",
         "history": [
           {
             "date": "9 Dec",
@@ -978,6 +983,10 @@
           },
           {
             "date": "15 Dec",
+            "premium": 1
+          },
+          {
+            "date": "16 Dec",
             "premium": 1
           }
         ]
@@ -1015,7 +1024,7 @@
         "premium": 26,
         "kostak": null,
         "subjectToSauda": null,
-        "updatedAt": "15/12/2026, 7:57:30 am",
+        "updatedAt": "16/12/2026, 3:31:48 am",
         "history": [
           {
             "date": "3 Dec",
@@ -1068,6 +1077,10 @@
           {
             "date": "15 Dec",
             "premium": 26
+          },
+          {
+            "date": "16 Dec",
+            "premium": 26
           }
         ]
       },
@@ -1104,7 +1117,7 @@
         "premium": 6,
         "kostak": null,
         "subjectToSauda": null,
-        "updatedAt": "15/12/2026, 7:57:30 am",
+        "updatedAt": "16/12/2026, 3:31:48 am",
         "history": [
           {
             "date": "11 Dec",
@@ -1124,6 +1137,10 @@
           },
           {
             "date": "15 Dec",
+            "premium": 6
+          },
+          {
+            "date": "16 Dec",
             "premium": 6
           }
         ]
@@ -1191,7 +1208,7 @@
         "premium": 0.5,
         "kostak": null,
         "subjectToSauda": null,
-        "updatedAt": "15/12/2026, 7:57:30 am",
+        "updatedAt": "16/12/2026, 3:31:48 am",
         "history": [
           {
             "date": "10 Dec",
@@ -1215,6 +1232,10 @@
           },
           {
             "date": "15 Dec",
+            "premium": 0.5
+          },
+          {
+            "date": "16 Dec",
             "premium": 0.5
           }
         ]
@@ -1252,7 +1273,7 @@
         "premium": 1,
         "kostak": null,
         "subjectToSauda": null,
-        "updatedAt": "15/12/2026, 7:57:30 am",
+        "updatedAt": "16/12/2026, 3:31:48 am",
         "history": [
           {
             "date": "10 Dec",
@@ -1276,6 +1297,10 @@
           },
           {
             "date": "15 Dec",
+            "premium": 1
+          },
+          {
+            "date": "16 Dec",
             "premium": 1
           }
         ]
@@ -1313,7 +1338,7 @@
         "premium": 3,
         "kostak": null,
         "subjectToSauda": null,
-        "updatedAt": "15/12/2026, 7:57:30 am",
+        "updatedAt": "16/12/2026, 3:31:48 am",
         "history": [
           {
             "date": "10 Dec",
@@ -1337,6 +1362,10 @@
           },
           {
             "date": "15 Dec",
+            "premium": 3
+          },
+          {
+            "date": "16 Dec",
             "premium": 3
           }
         ]
@@ -1423,7 +1452,7 @@
         "premium": 14,
         "kostak": null,
         "subjectToSauda": null,
-        "updatedAt": "15/12/2026, 7:57:30 am",
+        "updatedAt": "16/12/2026, 3:31:48 am",
         "history": [
           {
             "date": "9 Dec",
@@ -1451,6 +1480,10 @@
           },
           {
             "date": "15 Dec",
+            "premium": 14
+          },
+          {
+            "date": "16 Dec",
             "premium": 14
           }
         ]
@@ -1548,7 +1581,7 @@
         "premium": 12,
         "kostak": null,
         "subjectToSauda": null,
-        "updatedAt": "15/12/2026, 7:57:30 am",
+        "updatedAt": "16/12/2026, 3:31:48 am",
         "history": [
           {
             "date": "9 Dec",
@@ -1576,6 +1609,10 @@
           },
           {
             "date": "15 Dec",
+            "premium": 12
+          },
+          {
+            "date": "16 Dec",
             "premium": 12
           }
         ]
@@ -1613,7 +1650,7 @@
         "premium": 2.5,
         "kostak": null,
         "subjectToSauda": null,
-        "updatedAt": "15/12/2026, 7:57:30 am",
+        "updatedAt": "16/12/2026, 3:31:48 am",
         "history": [
           {
             "date": "28 Nov",
@@ -1686,6 +1723,10 @@
           {
             "date": "15 Dec",
             "premium": 2.5
+          },
+          {
+            "date": "16 Dec",
+            "premium": 2.5
           }
         ]
       },
@@ -1722,7 +1763,7 @@
         "premium": 213,
         "kostak": null,
         "subjectToSauda": null,
-        "updatedAt": "15/12/2026, 7:57:30 am",
+        "updatedAt": "16/12/2026, 3:31:48 am",
         "history": [
           {
             "date": "8 Dec",
@@ -1754,6 +1795,10 @@
           },
           {
             "date": "15 Dec",
+            "premium": 213
+          },
+          {
+            "date": "16 Dec",
             "premium": 213
           }
         ]
@@ -1791,7 +1836,7 @@
         "premium": 1.3,
         "kostak": null,
         "subjectToSauda": null,
-        "updatedAt": "15/12/2026, 7:57:30 am",
+        "updatedAt": "16/12/2026, 3:31:48 am",
         "history": [
           {
             "date": "5 Dec",
@@ -1836,6 +1881,10 @@
           {
             "date": "15 Dec",
             "premium": 1.3
+          },
+          {
+            "date": "16 Dec",
+            "premium": 1.3
           }
         ]
       },
@@ -1872,7 +1921,7 @@
         "premium": 12.75,
         "kostak": null,
         "subjectToSauda": null,
-        "updatedAt": "15/12/2026, 7:57:30 am",
+        "updatedAt": "16/12/2026, 3:31:48 am",
         "history": [
           {
             "date": "5 Dec",
@@ -1917,6 +1966,10 @@
           {
             "date": "15 Dec",
             "premium": 12.75
+          },
+          {
+            "date": "16 Dec",
+            "premium": 12.75
           }
         ]
       },
@@ -1953,7 +2006,7 @@
         "premium": 13,
         "kostak": null,
         "subjectToSauda": null,
-        "updatedAt": "15/12/2026, 7:57:30 am",
+        "updatedAt": "16/12/2026, 3:31:48 am",
         "history": [
           {
             "date": "3 Dec",
@@ -2006,6 +2059,10 @@
           {
             "date": "15 Dec",
             "premium": 13
+          },
+          {
+            "date": "16 Dec",
+            "premium": 13
           }
         ]
       },
@@ -2042,7 +2099,7 @@
         "premium": 13,
         "kostak": null,
         "subjectToSauda": null,
-        "updatedAt": "15/12/2026, 7:57:30 am",
+        "updatedAt": "16/12/2026, 3:31:48 am",
         "history": [
           {
             "date": "3 Dec",
@@ -2094,6 +2151,10 @@
           },
           {
             "date": "15 Dec",
+            "premium": 13
+          },
+          {
+            "date": "16 Dec",
             "premium": 13
           }
         ]
