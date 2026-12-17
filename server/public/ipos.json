@@ -1,449 +1,6 @@
 {
-  "updatedAt": "2026-12-17T06:23:36.191Z",
+  "updatedAt": "2026-12-17T13:38:41.744Z",
   "ipos": [
-    {
-      "id": "add",
-      "name": "Alps Digital Devices Limited",
-      "symbol": "ADD",
-      "board": "SME",
-      "status": "OPEN",
-      "priceMin": 112,
-      "priceMax": 118,
-      "lotSize": 1200,
-      "issueSizeCr": 40.65,
-      "freshIssueCr": null,
-      "ofsCr": null,
-      "openDate": "2026-12-15",
-      "closeDate": "2026-12-17",
-      "allotmentDate": "2026-12-18",
-      "refundDate": null,
-      "listingDate": "2026-12-22",
-      "registrar": null,
-      "exchange": "NSE",
-      "about": null,
-      "strengths": [],
-      "risks": [],
-      "financials": [],
-      "valuation": null,
-      "listingPrice": null,
-      "gmp": null,
-      "subscription": {
-        "total": 1.81
-      }
-    },
-    {
-      "id": "dasra",
-      "name": "Dasra Healthcare Limited",
-      "symbol": "DASRA",
-      "board": "SME",
-      "status": "OPEN",
-      "priceMin": 184,
-      "priceMax": 194,
-      "lotSize": 600,
-      "issueSizeCr": 72.75,
-      "freshIssueCr": null,
-      "ofsCr": null,
-      "openDate": "2026-12-15",
-      "closeDate": "2026-12-17",
-      "allotmentDate": "2026-12-18",
-      "refundDate": null,
-      "listingDate": "2026-12-22",
-      "registrar": null,
-      "exchange": "NSE",
-      "about": null,
-      "strengths": [],
-      "risks": [],
-      "financials": [],
-      "valuation": null,
-      "listingPrice": null,
-      "gmp": {
-        "premium": 25,
-        "kostak": null,
-        "subjectToSauda": null,
-        "updatedAt": "17/12/2026, 2:49:07 am",
-        "history": [
-          {
-            "date": "15 Dec",
-            "premium": 25
-          },
-          {
-            "date": "16 Dec",
-            "premium": 25
-          },
-          {
-            "date": "17 Dec",
-            "premium": 25
-          }
-        ]
-      },
-      "subscription": {
-        "total": 1.02
-      }
-    },
-    {
-      "id": "sillverton",
-      "name": "Sillverton Industries Limited",
-      "symbol": "SILLVERTON",
-      "board": "MAINBOARD",
-      "status": "OPEN",
-      "priceMin": 68,
-      "priceMax": 72,
-      "lotSize": 208,
-      "issueSizeCr": 305.05,
-      "freshIssueCr": null,
-      "ofsCr": null,
-      "openDate": "2026-12-16",
-      "closeDate": "2026-12-18",
-      "allotmentDate": "2026-12-21",
-      "refundDate": null,
-      "listingDate": "2026-12-23",
-      "registrar": null,
-      "exchange": "NSE",
-      "about": null,
-      "strengths": [],
-      "risks": [],
-      "financials": [],
-      "valuation": null,
-      "listingPrice": null,
-      "gmp": {
-        "premium": 6,
-        "kostak": null,
-        "subjectToSauda": null,
-        "updatedAt": "17/12/2026, 2:49:07 am",
-        "history": [
-          {
-            "date": "15 Dec",
-            "premium": 9
-          },
-          {
-            "date": "16 Dec",
-            "premium": 6
-          },
-          {
-            "date": "17 Dec",
-            "premium": 6
-          }
-        ]
-      },
-      "subscription": {
-        "total": 1.12
-      }
-    },
-    {
-      "id": "svatantra",
-      "name": "Svatantra Microfin Limited",
-      "symbol": "SVATANTRA",
-      "board": "MAINBOARD",
-      "status": "OPEN",
-      "priceMin": 104,
-      "priceMax": 110,
-      "lotSize": 136,
-      "issueSizeCr": 1571.11,
-      "freshIssueCr": null,
-      "ofsCr": null,
-      "openDate": "2026-12-16",
-      "closeDate": "2026-12-18",
-      "allotmentDate": "2026-12-21",
-      "refundDate": null,
-      "listingDate": "2026-12-23",
-      "registrar": null,
-      "exchange": "NSE",
-      "about": null,
-      "strengths": [],
-      "risks": [],
-      "financials": [],
-      "valuation": null,
-      "listingPrice": null,
-      "gmp": {
-        "premium": 1,
-        "kostak": null,
-        "subjectToSauda": null,
-        "updatedAt": "17/12/2026, 2:49:07 am",
-        "history": [
-          {
-            "date": "15 Dec",
-            "premium": 5
-          },
-          {
-            "date": "16 Dec",
-            "premium": 1
-          },
-          {
-            "date": "17 Dec",
-            "premium": 1
-          }
-        ]
-      },
-      "subscription": {
-        "total": 0.15
-      }
-    },
-    {
-      "id": "applcontnr",
-      "name": "APPL Containers Limited",
-      "symbol": "APPLCONTNR",
-      "board": "MAINBOARD",
-      "status": "OPEN",
-      "priceMin": 774,
-      "priceMax": 819,
-      "lotSize": 18,
-      "issueSizeCr": 214.7,
-      "freshIssueCr": null,
-      "ofsCr": null,
-      "openDate": "2026-12-17",
-      "closeDate": "2026-12-21",
-      "allotmentDate": "2026-12-22",
-      "refundDate": null,
-      "listingDate": "2026-12-24",
-      "registrar": null,
-      "exchange": "NSE",
-      "about": null,
-      "strengths": [],
-      "risks": [],
-      "financials": [],
-      "valuation": null,
-      "listingPrice": null,
-      "gmp": {
-        "premium": 26,
-        "kostak": null,
-        "subjectToSauda": null,
-        "updatedAt": "17/12/2026, 2:49:07 am",
-        "history": [
-          {
-            "date": "16 Dec",
-            "premium": 26
-          },
-          {
-            "date": "17 Dec",
-            "premium": 26
-          }
-        ]
-      },
-      "subscription": {
-        "total": 0.06
-      }
-    },
-    {
-      "id": "carlindia",
-      "name": "Carlsberg India Limited",
-      "symbol": "CARLINDIA",
-      "board": "MAINBOARD",
-      "status": "OPEN",
-      "priceMin": 404,
-      "priceMax": 425,
-      "lotSize": 35,
-      "issueSizeCr": 2570.96,
-      "freshIssueCr": null,
-      "ofsCr": null,
-      "openDate": "2026-12-17",
-      "closeDate": "2026-12-21",
-      "allotmentDate": "2026-12-22",
-      "refundDate": null,
-      "listingDate": "2026-12-24",
-      "registrar": null,
-      "exchange": "NSE",
-      "about": null,
-      "strengths": [],
-      "risks": [],
-      "financials": [],
-      "valuation": null,
-      "listingPrice": null,
-      "gmp": {
-        "premium": 90,
-        "kostak": null,
-        "subjectToSauda": null,
-        "updatedAt": "17/12/2026, 2:49:07 am",
-        "history": [
-          {
-            "date": "16 Dec",
-            "premium": 85
-          },
-          {
-            "date": "17 Dec",
-            "premium": 90
-          }
-        ]
-      },
-      "subscription": {
-        "total": 0.17
-      }
-    },
-    {
-      "id": "hotelpolo",
-      "name": "Hotel Polo Towers Limited",
-      "symbol": "HOTELPOLO",
-      "board": "MAINBOARD",
-      "status": "OPEN",
-      "priceMin": 255,
-      "priceMax": 268,
-      "lotSize": 55,
-      "issueSizeCr": 298.95,
-      "freshIssueCr": null,
-      "ofsCr": null,
-      "openDate": "2026-12-17",
-      "closeDate": "2026-12-21",
-      "allotmentDate": "2026-12-22",
-      "refundDate": null,
-      "listingDate": "2026-12-24",
-      "registrar": null,
-      "exchange": "NSE",
-      "about": null,
-      "strengths": [],
-      "risks": [],
-      "financials": [],
-      "valuation": null,
-      "listingPrice": null,
-      "gmp": null,
-      "subscription": {
-        "total": 0.04
-      }
-    },
-    {
-      "id": "ujinpharma",
-      "name": "Ujin Pharma Limited",
-      "symbol": "UJINPHARMA",
-      "board": "MAINBOARD",
-      "status": "OPEN",
-      "priceMin": 145,
-      "priceMax": 153,
-      "lotSize": 90,
-      "issueSizeCr": 205.11,
-      "freshIssueCr": null,
-      "ofsCr": null,
-      "openDate": "2026-12-17",
-      "closeDate": "2026-12-21",
-      "allotmentDate": "2026-12-22",
-      "refundDate": null,
-      "listingDate": "2026-12-24",
-      "registrar": null,
-      "exchange": "NSE",
-      "about": null,
-      "strengths": [],
-      "risks": [],
-      "financials": [],
-      "valuation": null,
-      "listingPrice": null,
-      "gmp": {
-        "premium": 5,
-        "kostak": null,
-        "subjectToSauda": null,
-        "updatedAt": "17/12/2026, 2:49:07 am",
-        "history": [
-          {
-            "date": "15 Dec",
-            "premium": 5
-          },
-          {
-            "date": "16 Dec",
-            "premium": 5
-          },
-          {
-            "date": "17 Dec",
-            "premium": 5
-          }
-        ]
-      },
-      "subscription": {
-        "total": 0.07
-      }
-    },
-    {
-      "id": "haritind",
-      "name": "Harit Industries Limited",
-      "symbol": "HARITIND",
-      "board": "SME",
-      "status": "OPEN",
-      "priceMin": 114,
-      "priceMax": 120,
-      "lotSize": 1200,
-      "issueSizeCr": 73.67,
-      "freshIssueCr": null,
-      "ofsCr": null,
-      "openDate": "2026-12-17",
-      "closeDate": "2026-12-21",
-      "allotmentDate": "2026-12-22",
-      "refundDate": null,
-      "listingDate": "2026-12-24",
-      "registrar": null,
-      "exchange": "NSE",
-      "about": null,
-      "strengths": [],
-      "risks": [],
-      "financials": [],
-      "valuation": null,
-      "listingPrice": null,
-      "gmp": null,
-      "subscription": {
-        "total": 0.33
-      }
-    },
-    {
-      "id": "anjalilab",
-      "name": "Anjali Labtech Limited",
-      "symbol": "ANJALILAB",
-      "board": "MAINBOARD",
-      "status": "UPCOMING",
-      "priceMin": 512,
-      "priceMax": 539,
-      "lotSize": 27,
-      "issueSizeCr": 1158.01,
-      "freshIssueCr": null,
-      "ofsCr": null,
-      "openDate": "2026-12-18",
-      "closeDate": "2026-12-22",
-      "allotmentDate": "2026-12-23",
-      "refundDate": null,
-      "listingDate": "2026-12-28",
-      "registrar": null,
-      "exchange": "NSE",
-      "about": null,
-      "strengths": [],
-      "risks": [],
-      "financials": [],
-      "valuation": null,
-      "listingPrice": null,
-      "gmp": {
-        "premium": 303,
-        "kostak": null,
-        "subjectToSauda": null,
-        "updatedAt": "17/12/2026, 2:49:07 am",
-        "history": [
-          {
-            "date": "17 Dec",
-            "premium": 303
-          }
-        ]
-      },
-      "subscription": null
-    },
-    {
-      "id": "ndrinvit",
-      "name": "NDR InvIT Trust",
-      "symbol": "NDRINVIT",
-      "board": "MAINBOARD",
-      "status": "UPCOMING",
-      "priceMin": 144,
-      "priceMax": 145,
-      "lotSize": 103,
-      "issueSizeCr": 755.21,
-      "freshIssueCr": null,
-      "ofsCr": null,
-      "openDate": "2026-12-18",
-      "closeDate": "2026-12-22",
-      "allotmentDate": "2026-12-28",
-      "refundDate": null,
-      "listingDate": "2026-12-31",
-      "registrar": null,
-      "exchange": "NSE",
-      "about": null,
-      "strengths": [],
-      "risks": [],
-      "financials": [],
-      "valuation": null,
-      "listingPrice": null,
-      "gmp": null,
-      "subscription": null
-    },
     {
       "id": "maharajapolyfab",
       "name": "Maharaja Polyfab",
@@ -652,6 +209,291 @@
       "subscription": null
     },
     {
+      "id": "ndrinvittrustinvit",
+      "name": "NDR InvIT Trust InvIT",
+      "symbol": "",
+      "board": "MAINBOARD",
+      "status": "UPCOMING",
+      "priceMin": null,
+      "priceMax": 145,
+      "lotSize": 103,
+      "issueSizeCr": 750,
+      "freshIssueCr": null,
+      "ofsCr": null,
+      "openDate": "2026-12-18",
+      "closeDate": "2026-12-22",
+      "allotmentDate": "2026-12-28",
+      "refundDate": null,
+      "listingDate": "2026-12-31",
+      "registrar": null,
+      "exchange": null,
+      "about": null,
+      "strengths": [],
+      "risks": [],
+      "financials": [],
+      "valuation": null,
+      "listingPrice": null,
+      "gmp": null,
+      "subscription": null
+    },
+    {
+      "id": "anjalilabtech",
+      "name": "Anjali Labtech",
+      "symbol": "",
+      "board": "MAINBOARD",
+      "status": "UPCOMING",
+      "priceMin": null,
+      "priceMax": 539,
+      "lotSize": 27,
+      "issueSizeCr": 1100,
+      "freshIssueCr": null,
+      "ofsCr": null,
+      "openDate": "2026-12-18",
+      "closeDate": "2026-12-22",
+      "allotmentDate": "2026-12-23",
+      "refundDate": null,
+      "listingDate": "2026-12-28",
+      "registrar": null,
+      "exchange": null,
+      "about": null,
+      "strengths": [],
+      "risks": [],
+      "financials": [],
+      "valuation": null,
+      "listingPrice": null,
+      "gmp": null,
+      "subscription": null
+    },
+    {
+      "id": "carlsberg",
+      "name": "Carlsberg India",
+      "symbol": "",
+      "board": "MAINBOARD",
+      "status": "OPEN",
+      "priceMin": null,
+      "priceMax": 425,
+      "lotSize": 35,
+      "issueSizeCr": 3672.8,
+      "freshIssueCr": null,
+      "ofsCr": null,
+      "openDate": "2026-12-17",
+      "closeDate": "2026-12-21",
+      "allotmentDate": "2026-12-22",
+      "refundDate": null,
+      "listingDate": "2026-12-24",
+      "registrar": null,
+      "exchange": null,
+      "about": null,
+      "strengths": [],
+      "risks": [],
+      "financials": [],
+      "valuation": null,
+      "listingPrice": null,
+      "gmp": null,
+      "subscription": {
+        "total": 0.8
+      }
+    },
+    {
+      "id": "hotelpolotowers",
+      "name": "Hotel Polo Towers",
+      "symbol": "",
+      "board": "MAINBOARD",
+      "status": "OPEN",
+      "priceMin": null,
+      "priceMax": 268,
+      "lotSize": 55,
+      "issueSizeCr": 418,
+      "freshIssueCr": null,
+      "ofsCr": null,
+      "openDate": "2026-12-17",
+      "closeDate": "2026-12-21",
+      "allotmentDate": "2026-12-22",
+      "refundDate": null,
+      "listingDate": "2026-12-24",
+      "registrar": null,
+      "exchange": null,
+      "about": null,
+      "strengths": [],
+      "risks": [],
+      "financials": [],
+      "valuation": null,
+      "listingPrice": null,
+      "gmp": null,
+      "subscription": {
+        "total": 0.05
+      }
+    },
+    {
+      "id": "haritindustries",
+      "name": "Harit Industries",
+      "symbol": "",
+      "board": "SME",
+      "status": "OPEN",
+      "priceMin": null,
+      "priceMax": 120,
+      "lotSize": 1200,
+      "issueSizeCr": 70,
+      "freshIssueCr": null,
+      "ofsCr": null,
+      "openDate": "2026-12-17",
+      "closeDate": "2026-12-21",
+      "allotmentDate": "2026-12-22",
+      "refundDate": null,
+      "listingDate": "2026-12-24",
+      "registrar": null,
+      "exchange": null,
+      "about": null,
+      "strengths": [],
+      "risks": [],
+      "financials": [],
+      "valuation": null,
+      "listingPrice": null,
+      "gmp": null,
+      "subscription": {
+        "total": 1.32
+      }
+    },
+    {
+      "id": "ujinpharma",
+      "name": "Ujin Pharma",
+      "symbol": "",
+      "board": "MAINBOARD",
+      "status": "OPEN",
+      "priceMin": null,
+      "priceMax": 153,
+      "lotSize": 90,
+      "issueSizeCr": 293.02,
+      "freshIssueCr": null,
+      "ofsCr": null,
+      "openDate": "2026-12-17",
+      "closeDate": "2026-12-21",
+      "allotmentDate": "2026-12-22",
+      "refundDate": null,
+      "listingDate": "2026-12-24",
+      "registrar": null,
+      "exchange": null,
+      "about": null,
+      "strengths": [],
+      "risks": [],
+      "financials": [],
+      "valuation": null,
+      "listingPrice": null,
+      "gmp": {
+        "premium": 5,
+        "kostak": null,
+        "subjectToSauda": null,
+        "updatedAt": "17/12/2026, 2:49:07 am",
+        "history": [
+          {
+            "date": "15 Dec",
+            "premium": 5
+          },
+          {
+            "date": "16 Dec",
+            "premium": 5
+          },
+          {
+            "date": "17 Dec",
+            "premium": 5
+          }
+        ]
+      },
+      "subscription": {
+        "total": 0.43
+      }
+    },
+    {
+      "id": "applcontainers",
+      "name": "Appl Containers",
+      "symbol": "",
+      "board": "MAINBOARD",
+      "status": "OPEN",
+      "priceMin": null,
+      "priceMax": 819,
+      "lotSize": 18,
+      "issueSizeCr": 306.72,
+      "freshIssueCr": null,
+      "ofsCr": null,
+      "openDate": "2026-12-17",
+      "closeDate": "2026-12-21",
+      "allotmentDate": "2026-12-22",
+      "refundDate": null,
+      "listingDate": "2026-12-24",
+      "registrar": null,
+      "exchange": null,
+      "about": null,
+      "strengths": [],
+      "risks": [],
+      "financials": [],
+      "valuation": null,
+      "listingPrice": null,
+      "gmp": null,
+      "subscription": {
+        "total": 3.26
+      }
+    },
+    {
+      "id": "sillvertonindustries",
+      "name": "Sillverton Industries",
+      "symbol": "",
+      "board": "MAINBOARD",
+      "status": "OPEN",
+      "priceMin": null,
+      "priceMax": 72,
+      "lotSize": 208,
+      "issueSizeCr": 425,
+      "freshIssueCr": null,
+      "ofsCr": null,
+      "openDate": "2026-12-16",
+      "closeDate": "2026-12-18",
+      "allotmentDate": "2026-12-21",
+      "refundDate": null,
+      "listingDate": "2026-12-23",
+      "registrar": null,
+      "exchange": null,
+      "about": null,
+      "strengths": [],
+      "risks": [],
+      "financials": [],
+      "valuation": null,
+      "listingPrice": null,
+      "gmp": null,
+      "subscription": {
+        "total": 2.27
+      }
+    },
+    {
+      "id": "svatantramicrofin",
+      "name": "Svatantra Microfin",
+      "symbol": "",
+      "board": "MAINBOARD",
+      "status": "OPEN",
+      "priceMin": null,
+      "priceMax": 110,
+      "lotSize": 136,
+      "issueSizeCr": 2115,
+      "freshIssueCr": null,
+      "ofsCr": null,
+      "openDate": "2026-12-16",
+      "closeDate": "2026-12-18",
+      "allotmentDate": "2026-12-21",
+      "refundDate": null,
+      "listingDate": "2026-12-23",
+      "registrar": null,
+      "exchange": null,
+      "about": null,
+      "strengths": [],
+      "risks": [],
+      "financials": [],
+      "valuation": null,
+      "listingPrice": null,
+      "gmp": null,
+      "subscription": {
+        "total": 0.5
+      }
+    },
+    {
       "id": "metatechventures",
       "name": "Meta Tech Ventures",
       "symbol": "",
@@ -693,7 +535,37 @@
         ]
       },
       "subscription": {
-        "total": 12.02
+        "total": 64.52
+      }
+    },
+    {
+      "id": "dasrahealthcare",
+      "name": "Dasra Healthcare",
+      "symbol": "",
+      "board": "SME",
+      "status": "OPEN",
+      "priceMin": null,
+      "priceMax": 194,
+      "lotSize": 600,
+      "issueSizeCr": 72.75,
+      "freshIssueCr": null,
+      "ofsCr": null,
+      "openDate": "2026-12-15",
+      "closeDate": "2026-12-17",
+      "allotmentDate": "2026-12-18",
+      "refundDate": null,
+      "listingDate": "2026-12-22",
+      "registrar": null,
+      "exchange": null,
+      "about": null,
+      "strengths": [],
+      "risks": [],
+      "financials": [],
+      "valuation": null,
+      "listingPrice": null,
+      "gmp": null,
+      "subscription": {
+        "total": 2.12
       }
     },
     {
@@ -723,7 +595,37 @@
       "listingPrice": null,
       "gmp": null,
       "subscription": {
-        "total": 1.03
+        "total": 1.14
+      }
+    },
+    {
+      "id": "alpsdigitaldevices",
+      "name": "Alps Digital Devices",
+      "symbol": "",
+      "board": "SME",
+      "status": "OPEN",
+      "priceMin": null,
+      "priceMax": 118,
+      "lotSize": 1200,
+      "issueSizeCr": 56.75,
+      "freshIssueCr": null,
+      "ofsCr": null,
+      "openDate": "2026-12-15",
+      "closeDate": "2026-12-17",
+      "allotmentDate": "2026-12-18",
+      "refundDate": null,
+      "listingDate": "2026-12-22",
+      "registrar": null,
+      "exchange": null,
+      "about": null,
+      "strengths": [],
+      "risks": [],
+      "financials": [],
+      "valuation": null,
+      "listingPrice": null,
+      "gmp": null,
+      "subscription": {
+        "total": 21.92
       }
     },
     {
