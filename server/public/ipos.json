@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T12:45:08.217Z",
+  "updatedAt": "2026-12-20T18:43:10.572Z",
   "ipos": [
     {
       "id": "applcontnr",
@@ -235,7 +235,7 @@
       "name": "Eco Fuel Systems (India) Limited",
       "symbol": "ECOFUEL",
       "board": "SME",
-      "status": "UPCOMING",
+      "status": "OPEN",
       "priceMin": 102,
       "priceMax": 108,
       "lotSize": 1200,
