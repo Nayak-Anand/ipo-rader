@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T06:03:20.296Z",
+  "updatedAt": "2026-12-21T15:57:34.851Z",
   "ipos": [
     {
       "id": "applcontnr",
@@ -28,7 +28,7 @@
       "listingPrice": null,
       "gmp": null,
       "subscription": {
-        "total": 2.06
+        "total": 4.36
       }
     },
     {
@@ -58,7 +58,7 @@
       "listingPrice": null,
       "gmp": null,
       "subscription": {
-        "total": 4.71
+        "total": 43.54
       }
     },
     {
@@ -88,7 +88,7 @@
       "listingPrice": null,
       "gmp": null,
       "subscription": {
-        "total": 0.08
+        "total": 0.83
       }
     },
     {
@@ -137,7 +137,7 @@
         ]
       },
       "subscription": {
-        "total": 1.59
+        "total": 4.96
       }
     },
     {
@@ -167,7 +167,7 @@
       "listingPrice": null,
       "gmp": null,
       "subscription": {
-        "total": 1.92
+        "total": 4.01
       }
     },
     {
@@ -197,7 +197,7 @@
       "listingPrice": null,
       "gmp": null,
       "subscription": {
-        "total": 5.09
+        "total": 9.98
       }
     },
     {
@@ -227,7 +227,7 @@
       "listingPrice": null,
       "gmp": null,
       "subscription": {
-        "total": 0.05
+        "total": 0.07
       }
     },
     {
@@ -257,7 +257,7 @@
       "listingPrice": null,
       "gmp": null,
       "subscription": {
-        "total": 0.23
+        "total": 0.41
       }
     },
     {
@@ -269,7 +269,7 @@
       "priceMin": 129,
       "priceMax": 136,
       "lotSize": 110,
-      "issueSizeCr": 134.64,
+      "issueSizeCr": 94.25,
       "freshIssueCr": null,
       "ofsCr": null,
       "openDate": "2026-12-22",
@@ -325,7 +325,7 @@
       "priceMin": 134,
       "priceMax": 142,
       "lotSize": 105,
-      "issueSizeCr": 423.88,
+      "issueSizeCr": 296.72,
       "freshIssueCr": null,
       "ofsCr": null,
       "openDate": "2026-12-22",
@@ -455,7 +455,7 @@
       "listingPrice": null,
       "gmp": null,
       "subscription": {
-        "total": 0.01
+        "total": 0.02
       }
     },
     {
@@ -485,7 +485,7 @@
       "listingPrice": null,
       "gmp": null,
       "subscription": {
-        "total": 2
+        "total": 3.12
       }
     },
     {
