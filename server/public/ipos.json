@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T06:34:07.375Z",
+  "updatedAt": "2026-12-24T15:51:15.513Z",
   "ipos": [
     {
       "id": "kbuild",
@@ -28,7 +28,7 @@
       "listingPrice": null,
       "gmp": null,
       "subscription": {
-        "total": 1.17
+        "total": 4.15
       }
     },
     {
@@ -58,7 +58,7 @@
       "listingPrice": null,
       "gmp": null,
       "subscription": {
-        "total": 0.24
+        "total": 1.3
       }
     },
     {
@@ -88,7 +88,7 @@
       "listingPrice": null,
       "gmp": null,
       "subscription": {
-        "total": 4.16
+        "total": 28.58
       }
     },
     {
@@ -100,7 +100,7 @@
       "priceMin": 100,
       "priceMax": 106,
       "lotSize": 141,
-      "issueSizeCr": 453,
+      "issueSizeCr": 314.67,
       "freshIssueCr": null,
       "ofsCr": null,
       "openDate": "2026-12-28",
@@ -156,7 +156,7 @@
       "priceMin": 252,
       "priceMax": 265,
       "lotSize": 56,
-      "issueSizeCr": 429.07,
+      "issueSizeCr": 300.35,
       "freshIssueCr": null,
       "ofsCr": null,
       "openDate": "2026-12-28",
@@ -184,7 +184,7 @@
       "priceMin": 77,
       "priceMax": 81,
       "lotSize": 1600,
-      "issueSizeCr": 21.07,
+      "issueSizeCr": 15.11,
       "freshIssueCr": null,
       "ofsCr": null,
       "openDate": "2026-12-28",
@@ -258,7 +258,7 @@
       "listingPrice": null,
       "gmp": null,
       "subscription": {
-        "total": 1.09
+        "total": 1.32
       }
     },
     {
