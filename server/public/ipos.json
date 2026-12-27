@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-27T13:49:45.297Z",
+  "updatedAt": "2026-12-27T19:01:06.191Z",
   "ipos": [
     {
       "id": "oswalcable",
       "name": "Oswal Cables Limited",
       "symbol": "OSWALCABLE",
       "board": "MAINBOARD",
-      "status": "UPCOMING",
+      "status": "OPEN",
       "priceMin": 100,
       "priceMax": 106,
       "lotSize": 141,
@@ -27,14 +27,16 @@
       "valuation": null,
       "listingPrice": null,
       "gmp": null,
-      "subscription": null
+      "subscription": {
+        "total": 0
+      }
     },
     {
       "id": "sfil",
       "name": "Shriram Food Industry Limited",
       "symbol": "SFIL",
       "board": "MAINBOARD",
-      "status": "UPCOMING",
+      "status": "OPEN",
       "priceMin": 52,
       "priceMax": 57,
       "lotSize": 260,
@@ -55,14 +57,16 @@
       "valuation": null,
       "listingPrice": null,
       "gmp": null,
-      "subscription": null
+      "subscription": {
+        "total": 0
+      }
     },
     {
       "id": "transline",
       "name": "Transline Technologies Limited",
       "symbol": "TRANSLINE",
       "board": "MAINBOARD",
-      "status": "UPCOMING",
+      "status": "OPEN",
       "priceMin": 252,
       "priceMax": 265,
       "lotSize": 56,
@@ -83,14 +87,16 @@
       "valuation": null,
       "listingPrice": null,
       "gmp": null,
-      "subscription": null
+      "subscription": {
+        "total": 0
+      }
     },
     {
       "id": "conceptia",
       "name": "Conceptia Technologies Limited",
       "symbol": "CONCEPTIA",
       "board": "SME",
-      "status": "UPCOMING",
+      "status": "OPEN",
       "priceMin": 77,
       "priceMax": 81,
       "lotSize": 1600,
