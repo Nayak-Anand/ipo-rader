@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T07:33:41.010Z",
+  "updatedAt": "2026-12-29T16:42:50.878Z",
   "ipos": [
     {
       "id": "oswalcable",
@@ -28,7 +28,7 @@
       "listingPrice": null,
       "gmp": null,
       "subscription": {
-        "total": 0.53
+        "total": 0.78
       }
     },
     {
@@ -58,7 +58,7 @@
       "listingPrice": null,
       "gmp": null,
       "subscription": {
-        "total": 3.56
+        "total": 4.51
       }
     },
     {
@@ -88,7 +88,7 @@
       "listingPrice": null,
       "gmp": null,
       "subscription": {
-        "total": 1.87
+        "total": 2.46
       }
     },
     {
@@ -118,7 +118,7 @@
       "listingPrice": null,
       "gmp": null,
       "subscription": {
-        "total": 107.71
+        "total": 180.66
       }
     },
     {
